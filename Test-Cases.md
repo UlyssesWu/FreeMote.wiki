@@ -6,7 +6,7 @@ Some test cases are written in unofficial names.
 | Anion series | D加密大师 | EMT |
 | Escape! District#11 | 岛国行记 | EMT |
 | UnfreeMote Template | え?も…ふりではない | MMO |
-| Wild Vocation | 野战旅途 | EMT |
+| Wild Vacation | 野战旅途 | EMT |
 | Sugarfall Tampering | 糖尿！ | IMG,SCR |
 | Dracula's Fist | 水都窑子 | MTN |
 | Onii-chan, Ready to die? | 欧尼酱准备好赴死了吗 | DAPK |
