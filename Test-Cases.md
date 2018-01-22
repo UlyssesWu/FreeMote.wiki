@@ -1,0 +1,12 @@
+Some test cases are written in unofficial names.
+
+| EN Name | CN/JP Name   | Type |
+| --------   | -----   | :----: |
+| Cats Hell series | 奶抠啪啦 | EMT |
+| Anion series | D加密大师 | EMT |
+| Escape! District#11 | 岛国行记 | EMT |
+| UnfreeMote Template | えもふりではない | MMO |
+| Wild Vocation | 野战旅途 | EMT |
+| Sugarfall Tampering | 糖尿！ | IMG,SCR |
+| Dracula's Fist | 水都窑子 | MTN |
+|  |  |  |
