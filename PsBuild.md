@@ -2,9 +2,7 @@
 **PsBuild** is a tool to compile PSB description jsons to PSB.
 
 ## pcc
-PsBuild is `pcc` compatible. PsBuild can accept `res.json` as resource json.
-
-If you use parameter `/raw` in PsBuild, it will export raw resources just like `pcc`, except the file extension differs (`.raw` in PsBuild / `.bin` in `pcc`). By default (using parameter `/ep`) PsBuild always try to convert resources to a friendly format and name, but sometimes this will cause errors and the resources are not exported. At this time you can use `/raw` to make sure all resources are exported, in raw binary.
+PsBuild is `pcc` compatible. PsBuild accepts both `res.json`(psbtools `decompiler`) and `resx.json`(PsbDecompile) as resource json.
 
 ## Resource Json
 `resx.json` is a new format of resource json used by PsBuild. When decompiling PSB, some information is lost, and `resx.json` is used to keep them, and provide some options for compile at the same time. However, if you specify parameters in PsBuild, the corresponding setting in `resx.json` will be ignored.
