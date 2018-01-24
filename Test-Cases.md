@@ -9,5 +9,5 @@ Some test cases are written in unofficial names.
 | Wild Vacation | 野战旅途 | EMT |
 | Sugarfall Tampering | 糖尿！ | IMG,SCR |
 | Dracula's Fist | 水都窑子 | MTN |
-| Onii-chan, Ready to die? | 欧尼酱准备好赴死了吗 | DAPK |
+| Onii-chan, Ready to die? | 欧尼酱准备好赴死了吗 | DPAK |
 |  |  |  |
