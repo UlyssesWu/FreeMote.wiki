@@ -1,1 +1,5 @@
-Welcome to the FreeMote wiki!
+FreeMote is a set of tool libs for Packaged Struct Binary (PSB) format (including PSB/MDF/PIMG/SCN etc.).
+
+Besides the instruction here, you can also read following instructions by others:
+
+* [How To Translate Kirikiri/KRKRZ Based VN Games](https://track6.mixtape.moe/borxdo.pdf) by @0xh3LL0
