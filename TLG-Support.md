@@ -2,7 +2,7 @@
 
 [TlgLib](https://github.com/Project-AZUSA/TlgLib) (FreeMote.Tlg) is a .NET wrapper for `libtlg` to load & save TLG images, developed mainly for FreeMote.
 
-To enable TLG encoding support, Download `TlgLib.dll` and put it in the same folder as `FreeMote.Plugins.dll` and FreeMote tools. If it goes well, you will see an extra line in `PsbDecompile` and `PsBuild`:
+To enable TLG encoding support, [Download](https://github.com/Project-AZUSA/TlgLib/releases) `TlgLib.dll` and put it in the same folder as `FreeMote.Plugins.dll` and FreeMote tools. If it goes well, you will see an extra line in `PsbDecompile` and `PsBuild`:
 
 > TLG Plugin Enabled.
 
