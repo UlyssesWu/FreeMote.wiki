@@ -8,3 +8,5 @@ Besides the instruction here, you can also read following instructions by others
 
 ---
 FreeMote is developed by **[Ulysses](https://github.com/UlyssesWu)** from [Project AZUSA](https://github.com/Project-AZUSA)
+
+FreeMote is licensed under LGPLv3
