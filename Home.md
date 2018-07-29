@@ -1,5 +1,13 @@
 **FreeMote** is a set of tool libs for Packaged Struct Binary (PSB) format (including PSB/MDF/PIMG/SCN etc.).
 
+You're welcomed to share me (via email) emote PSBs for research and my collection!
+
+Currently I want PSBs from:
+
+* Maitetsu (我的铁路)
+* Malus Code (海棠代码)
+* Love Kami series
+
 Besides the instruction here, you can also read following instructions by others:
 
 * [How To Translate Kirikiri/KRKRZ Based VN Games](https://track6.mixtape.moe/borxdo.pdf) by @[0xh3LL0](https://github.com/0xh3LL0)
