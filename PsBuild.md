@@ -12,7 +12,8 @@ For example, you can set `CryptKey` in `resx.json`, and the PSB will be encrypte
 `resx.json` may changes with the updates of PsBuild. Be careful if you modified it and then switched to a new version of PsBuild.
 
 ## Picture Resource
-PsBuild identifies pictures' format by their file extensions and convert common picture formats to the format PSB used. Currently the conversion in PsBuild only works for emote PSB. 
+PsBuild identifies pictures' format by their file extensions and convert common picture formats to the format PSB used. 
+For TLG image support, follow the [[TLG Support]] instructions.
 
 ## The compiled PSB does not work
 1. Use `/v{Version}` to set a corresponding PSB version (usually try `/v2` first). You can also set version in `resx.json`.
