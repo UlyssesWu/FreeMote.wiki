@@ -4,7 +4,6 @@ You're welcomed to share me (via email) emote PSBs for research and my collectio
 
 Currently I want PSBs from:
 
-* Maitetsu (我的铁路)
 * Malus Code (海棠代码)
 * Love Kami series
 
