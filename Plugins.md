@@ -1,0 +1,37 @@
+# Plugins
+Since FreeMote v1.3, you can add 3 types of plugins to extend the FreeMote. `FreeMote.Plugins` contains some default plugins, and you can learn them to write your plugin.
+
+## Image Formatter
+Image Formatter handles the conversion for special image formats (e.g. TLG).
+
+### FreeMote.Tlg
+An ImageFormatter plugin to enable TLG encode/decode support via **TlgLib** (by Ulysses).
+
+[TlgLib](https://github.com/Project-AZUSA/TlgLib) is a .NET wrapper for `libtlg` to load & save TLG images, developed mainly for FreeMote.
+
+With TLG plugin enabled, `PsbDecompile` will convert TLG to PNG when using `/ep` (TLG no longer kept), and `PsBuild` will convert PNG back to TLG when compiling.
+
+If TLG plugin is not available, FreeMote still uses managed TLG loader, which can only load(decode) TLG. `PsbDecompile` will generate both TLG and PNG when using `/ep` (TLG images are referred in Json and PNG images are references for you), and `PsBuild` still uses TLG when compiling.
+
+## Shell
+Many PSBs are compressed using different compression methods. Shell plugins are used to covert between PSB and shell types.
+
+### FreeMote.Lz4
+A Shell plugin to enable LZ4 shell support via **LZ4.Frame** (by Ulysses).
+
+[LZ4.Frame](https://github.com/UlyssesWu/LZ4.Frame) is a managed LZ4 Frame compress/decompress lib based on lz4net.
+
+### FreeMote.Mdf
+A Shell plugin to enable MDF shell support. MDF type is used mainly on MMO.
+
+### FreeMote.Psz
+A Shell plugin to enable PSZ shell support.
+
+## KeyProvider
+KeyProvider is used to provide keys for encrypted (_impure_) PSBs. You can implement it via different strategies (database / finding in engine etc.).
+
+### FreeMote.Purify (unreleased)
+A KeyProvider to infer key from impure PSBs.
+
+## Enable Plugins
+You have to put your plugin DLLs in a "Plugins" folder which at the same position as `FreeMote.dll`.
