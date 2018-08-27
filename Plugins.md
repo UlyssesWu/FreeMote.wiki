@@ -14,7 +14,7 @@ With TLG plugin enabled, `PsbDecompile` will convert TLG to PNG when using `/ep`
 If TLG plugin is not available, FreeMote still uses managed TLG loader, which can only load(decode) TLG. `PsbDecompile` will generate both TLG and PNG when using `/ep` (TLG images are referred in Json and PNG images are references for you), and `PsBuild` still uses TLG when compiling.
 
 ## Shell
-Many PSBs are compressed using different compression methods. Shell plugins are used to covert between PSB and shell types.
+Many PSBs are compressed using different compression methods. Shell plugins are used to convert between PSB and shell types.
 
 ### FreeMote.Lz4
 A Shell plugin to enable LZ4 shell support via **LZ4.Frame** (by Ulysses).
