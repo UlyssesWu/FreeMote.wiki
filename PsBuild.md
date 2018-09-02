@@ -13,7 +13,7 @@ For example, you can set `CryptKey` in `resx.json`, and the PSB will be encrypte
 
 ## Picture Resource
 PsBuild identifies pictures' format by their file extensions and convert common picture formats to the format PSB used. 
-For TLG image support, follow the [[TLG Support]] instructions.
+For TLG image support, read [[Plugins]] for more details.
 
 ## The compiled PSB does not work
 1. Use `/v{Version}` to set a corresponding PSB version (usually try `/v2` first). You can also set version in `resx.json`.
