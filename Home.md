@@ -13,6 +13,8 @@ Besides the instruction here, you can also read following instructions by others
 
 If you've used it in a project, I'd be glad to know!
 
+*EMT is a short for "い(**E**)もう(Mou)と(To)".*
+
 ---
 FreeMote is developed by **[Ulysses](https://github.com/UlyssesWu)** from [Project AZUSA](https://github.com/Project-AZUSA)
 
