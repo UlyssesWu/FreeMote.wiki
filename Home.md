@@ -13,7 +13,15 @@ Besides the instruction here, you can also read following instructions by others
 
 If you've used it in a project, I'd be glad to know!
 
+## Trivials
 *EMT is a short for "い(**E**)もう(Mou)と(To)".*
+
+All tools' names except `EmtConvert`(which comes from `emote_conv`) are coming from programming tools:
+
+* PsbDecompile <- JustDecompile
+* PsBuild <- MsBuild
+* EmtMake <- cmake/nmake
+* Psc <- csc
 
 ---
 FreeMote is developed by **[Ulysses](https://github.com/UlyssesWu)** from [Project AZUSA](https://github.com/Project-AZUSA)
