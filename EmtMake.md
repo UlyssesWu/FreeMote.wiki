@@ -1,10 +1,10 @@
 # EmtMake
 _EmtMake is in preview state, so it's normal if failed._
 
-EmtMake is a tool to decompile (recover) EMT PSB to MMO(emtproj) project. You can consider PSB as a .NET `exe`, then the MMO is like `sln` file which can be opened by editor (`mmo -> EMT Editor` / `sln -> Visual Studio`). 
+EmtMake is a tool to decompile (recover) EMT PSB to MMO(emtproj) project. You can consider PSB as a compiled `exe`, then the MMO is like a `sln` project file which can be opened by editor (`mmo -> EMT Editor` / `sln -> Visual Studio`). 
 
 ## Input
-EmtMake only accept **pure krkr PSB** as input. Other platforms (e.g. win/common) is not supported for now.
+EmtMake only accepts **pure krkr PSB** as input. Other platforms (e.g. win/common) are not supported for now.
 Although FreeMote supports platform conversion between krkr and win/common, the PSB converted from win/common will not be valid for EmtMake.
 
 ## LICENSE
