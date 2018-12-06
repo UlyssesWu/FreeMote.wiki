@@ -1,7 +1,7 @@
 # EmtMake
 _EmtMake is in preview state, so it's normal if failed._
 
-EmtMake is a tool to decompile (recover) EMT PSB to MMO(emtproj) project. You can consider PSB as a compiled `exe`, then the MMO is like a `sln` project file which can be opened by editor (`mmo -> EMT Editor` / `sln -> Visual Studio`). 
+**EmtMake** is a tool to decompile (recover) EMT PSB to MMO(emtproj) project. You can consider PSB as a compiled `exe`, then the MMO is like a `sln` project file which can be opened by editor (`mmo -> EMT Editor` / `sln -> Visual Studio`). 
 
 ## Input
 EmtMake works best when input is a **pure krkr PSB**. It also supports _some_ pure win/common PSBs.
