@@ -17,9 +17,9 @@ If TLG plugin is not available, FreeMote still uses managed TLG loader, which ca
 Many PSBs are compressed using different compression methods. Shell plugins are used to convert between PSB and shell types.
 
 ### FreeMote.Lz4
-A Shell plugin to enable LZ4 shell support via **LZ4.Frame** (by Ulysses).
+A Shell plugin to enable LZ4 shell support.
 
-[LZ4.Frame](https://github.com/UlyssesWu/LZ4.Frame) is a managed LZ4 Frame compress/decompress lib based on lz4net.
+[LZ4.Frame](https://github.com/UlyssesWu/LZ4.Frame) is a managed LZ4 Frame compress/decompress lib based on lz4net, developed mainly for FreeMote.Lz4. It has been replaced now.
 
 ### FreeMote.Mdf
 A Shell plugin to enable MDF shell support. MDF type is used mainly on MMO.
