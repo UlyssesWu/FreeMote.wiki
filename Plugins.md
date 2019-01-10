@@ -27,6 +27,9 @@ A Shell plugin to enable MDF shell support. MDF type is used mainly on MMO.
 ### FreeMote.Psz
 A Shell plugin to enable PSZ shell support.
 
+### FreeMote.Psd
+A Shell plugin to convert EMT PSB to Photoshop PSD. The output PSD is licensed under CC BY-NC-SA 4.0. You have to keep my name and no commercial usage allowed.
+
 ## KeyProvider
 KeyProvider is used to provide keys for encrypted (_impure_) PSBs. You can implement it via different strategies (database / finding in engine etc.).
 
