@@ -1,6 +1,6 @@
 **FreeMote** is a set of tool libs for Packaged Struct Binary (PSB) format (including PSB/MDF/PIMG/SCN etc.).
 
-You're welcomed to share me (via email) emote PSBs for research and my collection!
+You're welcomed to share me (via email) EMT PSBs for research and my collection!
 
 Currently I want PSBs from:
 
@@ -14,16 +14,15 @@ Besides the instruction here, you can also read following instructions by others
 If you've used it in a project, I'd be glad to know!
 
 ## Trivials
-*EMT is a short for "い(**E**)もう(Mou)と(To)".*
+*EMT* referred in this repo is a short for "い(**E**)もう(Mou)と(To)". It definitely not represents for something like Emotional Motion Technology.
 
 All tools' names except `EmtConvert`(which comes from `emote_conv`) are coming from programming tools:
 
 * PsbDecompile <- JustDecompile
 * PsBuild <- MsBuild
 * EmtMake <- cmake/nmake
-* Psc <- csc
 
 ---
 FreeMote is developed by **[Ulysses](https://github.com/UlyssesWu)** from [Project AZUSA](https://github.com/Project-AZUSA)
 
-FreeMote is licensed under LGPLv3
+FreeMote is licensed under LGPLv3.
