@@ -1,15 +1,14 @@
 # FreeMote Viewer
 
-**FreeMote Viewer** is a tool to view pure (and also some impure) Emote models.
+**FreeMote Viewer** is a tool to view pure (and also some impure) EMT models.
 
 ## Usage
-Drag & drop Emote PSB model file on this tool.
+Drag & drop EMT PSB model file on this tool.
 
 Click `Motion` button to view character's animations.
 
 ## Supported models
 
-* pure PSBv2
-* pure PSBv3
+* pure PSBv2-v4
 * impure PSBv3+ (via `DullahanLoad`)
-* compressed PSB (via `Plugins/IPsbShell`)
+* compressed PSB (via `Plugins/PsbShell`)
