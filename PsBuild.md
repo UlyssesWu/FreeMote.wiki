@@ -17,6 +17,6 @@ For TLG image support, read [[Plugins]] for more details.
 
 ## The compiled PSB does not work
 1. Use `/v{Version}` to set a corresponding PSB version (usually try `/v2` first). You can also set version in `resx.json`.
-2. If the PSB have to be encrypted, do it using `PsBuild /k{Key}` or `EmoteConv`.
+2. If the PSB have to be encrypted, do it using `PsBuild /k{Key}` or `EmtConvert`.
 3. Make sure the jsons are valid (both syntax and content).
 4. If you are using FreeMote libs, make sure you have called `PSB.Merge()` before `PSB.Build()`.
