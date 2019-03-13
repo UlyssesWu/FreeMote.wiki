@@ -12,3 +12,8 @@ Click `Motion` button to view character's animations.
 * pure PSBv2-v4
 * impure PSBv3+ (via `DullahanLoad`)
 * compressed PSB (via `Plugins/PsbShell`)
+
+## Unsupported models
+
+* impure PSBv2 (unless you have a proper `IPsbKeyProvider`)
+* partial PSBs (several PSBs which must be loaded at same time to show - need more samples)
