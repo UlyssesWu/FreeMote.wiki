@@ -23,4 +23,4 @@ All tools' names except `EmtConvert`(which comes from `emote_conv`) are coming f
 * EmtMake <- cmake/nmake
 
 ---
-FreeMote is developed by **[Ulysses](https://github.com/UlyssesWu)** from [Project AZUSA](https://github.com/Project-AZUSA)
+FreeMote is developed by **[Ulysses](https://github.com/UlyssesWu)** from [Project AZUSA](https://github.com/Project-AZUSA) and [Independent Galgrammer](https://github.com/galgrammer)
