@@ -24,5 +24,3 @@ All tools' names except `EmtConvert`(which comes from `emote_conv`) are coming f
 
 ---
 FreeMote is developed by **[Ulysses](https://github.com/UlyssesWu)** from [Project AZUSA](https://github.com/Project-AZUSA)
-
-FreeMote is licensed under LGPLv3.
