@@ -1,3 +1,5 @@
+You can ask me (via email) for another license if you want to use FreeMote commercially.
+
 ## Source Code & Tools
 FreeMote is licensed under **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://github.com/UlyssesWu/FreeMote/blob/master/FreeMote/FreeMote.LICENSE.txt)**.
 
