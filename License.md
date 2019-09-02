@@ -1,5 +1,7 @@
 ## Source Code & Tools
-FreeMote is licensed under **[LGPL v3](https://github.com/UlyssesWu/FreeMote/blob/master/FreeMote/FreeMote.LICENSE.txt)**.
+FreeMote is licensed under **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://github.com/UlyssesWu/FreeMote/blob/master/FreeMote/FreeMote.LICENSE.txt)**.
+
+To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 
 ## Outputs
 
