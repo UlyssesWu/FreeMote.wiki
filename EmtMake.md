@@ -9,7 +9,7 @@ EmtMake works best when input is a **pure krkr PSB**. It also supports _some_ pu
 ## LICENSE
 FreeMote EmtMake feature (including `MmoBuilder`) requires [CC-BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license for output.
 
-* BY: You should keep FreeMote & author info in MMO comments (metadata).
+* BY: You should keep FreeMote & author info in MMO comments (metadata), and attach FreeMote & author info when you release anything produced by FreeMote.
 * NC: No commercial usage allowed.
 * SA: If you remixed the MMO, the remixed MMO/PSB still follows this license.
 
