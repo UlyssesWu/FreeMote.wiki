@@ -18,6 +18,10 @@ For TLG image support, read [[Plugins]] for more details.
 ## Link
 External Texture PSB is a kind of PSB whose resources are not contained in PSB itself. Since FreeMote Viewer is using DX SDK which can not support such PSB, there is a `Link` feature in PsBuild to embed textures into an external texture PSB and make it a normal (texture embedded) PSB. Texture names should be something like `sample_tex000.png`.
 
+Example:
+
+ `PsBuild link sample.psb sample_tex000.png sample_tex001.png`
+
 ## The compiled PSB does not work
 1. Use `-v {Version}` to set a corresponding PSB version (usually try `-v 2` first). You can also set version in `resx.json`.
 2. If the PSB have to be encrypted, do it using `PsBuild -k {Key}` or `EmtConvert`.
