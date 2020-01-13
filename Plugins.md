@@ -9,7 +9,7 @@ An ImageFormatter plugin to enable TLG encode/decode support via **TlgLib** (by 
 
 [TlgLib](https://github.com/Project-AZUSA/TlgLib) is a .NET wrapper for `libtlg` to load & save TLG images, developed mainly for FreeMote.
 
-With TLG plugin enabled, `PsbDecompile` will convert TLG to PNG when using `/ep` (TLG no longer kept), and `PsBuild` will convert PNG back to TLG when compiling.
+With TLG plugin enabled, `PsbDecompile` will convert TLG to PNG when using `-e png` (TLG no longer kept), and `PsBuild` will convert PNG back to TLG when compiling.
 
 If TLG plugin is not available, FreeMote still uses managed TLG loader, which can only load(decode) TLG. `PsbDecompile` will generate both TLG and PNG when using `/ep` (TLG images are referred in Json and PNG images are references for you), and `PsBuild` still uses TLG when compiling.
 
