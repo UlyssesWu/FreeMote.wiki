@@ -27,3 +27,4 @@ Example:
 2. If the PSB have to be encrypted, do it using `PsBuild -k {Key}` or `EmtConvert`.
 3. Make sure the jsons are valid (both syntax and content).
 4. If you are using FreeMote libs, make sure you have called `PSB.Merge()` before `PSB.Build()`.
+5. If your PSB is an External Texture PSB, link textures into the PSB using `PsBuild link`.
