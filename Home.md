@@ -16,7 +16,7 @@ If you've used it in a project, I'd be glad to know!
 ## Trivials
 *EMT* referred in this repo is a short for "い(**E**)もう(Mou)と(To)". It definitely not represents for something like Emotional Motion Technology.
 
-All tools' names except `EmtConvert`(which comes from `emote_conv`) are coming from programming tools:
+The following tools' names are inspired by programming tools:
 
 * PsbDecompile <- JustDecompile
 * PsBuild <- MsBuild
