@@ -1,5 +1,7 @@
 **FreeMote** is a set of tool libs for Packaged Struct Binary (PSB) format (including PSB/MDF/PIMG/SCN etc.).
 
+Type `-h` command for tools' instructions. For example, if you don't know how to use PsBuild, just type `PsBuild -h`; If you don't understand PsBuild "info-psb" command (what's that or how to use that), type `PsBuild info-psb -h`. 
+
 You're welcomed to share me (via email) EMT PSBs for research and my collection!
 
 Currently I want PSBs from:
