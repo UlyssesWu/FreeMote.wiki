@@ -12,6 +12,6 @@ Some test cases are written in unofficial names.
 | Onii-chan, Ready to die? | 欧尼酱准备好赴死了吗 | DPAK |
 | My Iron | 爱上老铁 | EMT |
 | Bicchi to Ore to Aijin to. | 碧池和我与小三 | EMT |
-|  |  |  |
+| Plastic RAM | 塑料内存条 | MTN (PSV) |
 
 I'd like to give *Cats Hell: Redundant* a star for its using a FreeMote compatible engine!
