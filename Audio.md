@@ -43,7 +43,7 @@ Decode: ✔Don't require External Tool
 
 Encode: ⚠Need External Tool
 
-Notes: You can set AT9 encode bitrate using `"At9BitRate": 60` in `resx.json` `Context`. By default FreeMote is using 96, which is the best quality for single channel audio. However some games is using `60` for less size.
+Notes: You can set AT9 encode bitrate using `"At9BitRate": 60` in `resx.json` `Context`. By default FreeMote is using 96, which is the best quality for single channel audio. However some games is using `60` for a smaller size.
 
 ## OPUS (NX)
 Decode: ✔Don't require External Tool
