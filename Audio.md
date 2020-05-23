@@ -30,14 +30,14 @@ Legends:
 - ❌: No support
 
 ## XWMA
-External Tool: `xWMAEncode.exe` from DX SDK.
+External Tool: `xWMAEncode.exe` from DX9 SDK
 
 Decode: ⚠Need External Tool to get WAV, otherwise extract XWMA file
 
 Encode: ⚠Need External Tool
 
 ## AT9
-External Tool: `at9tool.exe` from PS4 SDK.
+External Tool: `at9tool.exe` from PS4 SDK
 
 Decode: ✔Don't require External Tool
 
