@@ -1,5 +1,5 @@
 # Plugins
-Since FreeMote v1.3, you can add 3 types of plugins to extend the FreeMote. `FreeMote.Plugins` contains some default plugins, and you can learn them to write your plugin.
+You can write plugins to extend FreeMote. `FreeMote.Plugins` and `FreeMote.Plugins.Audio` are official plugins, and you can learn them to write your plugin. The official plugins are usually Windows only, so it's still possible to use FreeMote in other platforms without these plugins.
 
 ## Image Formatter
 Image Formatter handles the conversion for special image formats (e.g. TLG).
@@ -33,11 +33,28 @@ A Shell plugin to enable PSP shell support. Decompression method by @morkt.
 ### FreeMote.Psd
 A Shell plugin to convert EMT PSB to Photoshop PSD. The output PSD is licensed under CC BY-NC-SA 4.0. You have to keep my name and no commercial usage allowed. If you use the output PSD to make models (E-mote/Live2D/Spine etc.), **you can NOT sell them or use them for profit**.
 
+## Audio Formatter
+Audio Formatter handles the conversion for special audio formats.
+
+The [VGAudio](https://github.com/Thealexbarney/VGAudio) library is used in FreeMote official audio plugins.
+
+### FreeMote.Xwma
+An Audio Formatter to convert between XWMA (used in DX games) and WAV.
+
+### FreeMote.NxOpus
+An Audio Formatter to convert between OPUS (used in NSwitch games) and WAV.
+
+### FreeMote.At9
+An Audio Formatter to convert between AT9 (used in PS* games) and WAV.
+
 ## KeyProvider
 KeyProvider is used to provide keys for encrypted (_impure_) PSBs. You can implement it via different strategies (database / finding in engine etc.).
 
 ### FreeMote.Purify (unreleased)
 A KeyProvider to infer key from impure PSBs.
+
+## PsbSpecialType
+PsbSpecialType let you add support for special types of PSB. You can implement extract (`OutputResources`) and repack (`Link`) processes.
 
 ## Enable Plugins
 You have to put your plugin DLLs in a "Plugins" folder which at the same position as `FreeMote.dll`.
