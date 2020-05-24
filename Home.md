@@ -18,6 +18,8 @@ If you've used it in a project, I'd be glad to know!
 ## Trivials
 *EMT* referred in this repo is a short for "い(**E**)もう(Mou)と(To)". It definitely not represents for something like Emotional Motion Technology.
 
+This library/tool is called **FreeMote**, please do not mention it as "Freemote" or "freemote".
+
 The following tools' names are inspired by programming tools:
 
 * PsbDecompile <- JustDecompile
