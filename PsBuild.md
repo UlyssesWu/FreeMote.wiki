@@ -5,7 +5,7 @@
 PsBuild is `pcc` compatible. PsBuild accepts both `res.json`(psbtools `decompiler`) and `resx.json`(PsbDecompile) as resource json.
 
 ## Resource Json
-`resx.json` is a new format of resource json used by PsBuild. When decompiling PSB, some information is lost, and `resx.json` is used to keep them, and provide some options for compile at the same time. However, if you specify parameters in PsBuild, the corresponding setting in `resx.json` will be ignored.
+`resx.json` is a new format of resource json used by PsBuild. When decompiling PSB, some information is lost, and `resx.json` is used to keep them, and provide some options for compile at the same time. However, if you use arguments for PsBuild, the corresponding setting in `resx.json` will be ignored.
 
 For example, you can set `CryptKey` in `resx.json`, and the PSB will be encrypted after compiling. (This only works for EMT PSB.)
 
