@@ -4,10 +4,6 @@ Type `-h` command for tools' instructions. For example, if you don't know how to
 
 You're welcomed to share me (via email) EMT PSBs for research and my collection!
 
-Currently I want PSBs from:
-
-* Malus Code (海棠代码)
-* Love Kami series
 
 Besides the instruction here, you can also read following instructions by others:
 
