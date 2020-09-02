@@ -1,5 +1,5 @@
 # Audio
-FreeMote supports extract/repack audio files in `sound_archive` type PSB with `FreeMote.Plugins.Audio` official plugins.
+FreeMote supports extract/repack audio files in `sound_archive` type PSB with `FreeMote.Plugins` official plugins.
 
 However, it relies on some external tools, and FreeMote releases don't include them by default. If you want to extract the specific audio, read this wiki carefully and find the tool you need by yourself, and put it into a `Tools` folder alongside the FreeMote tools. Your FreeMote directory should then look like this:
 
