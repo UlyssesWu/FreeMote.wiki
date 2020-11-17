@@ -16,8 +16,7 @@ Click `Motion` button to view character's animations.
 
 ## Unsupported models
 
-* impure PSBv2 (unless you have a proper `IPsbKeyProvider`)
-* partial PSBs (several PSBs which must be loaded at same time to show - need more samples)
+* impure PSBv2 (unless you have a proper `IPsbKeyProvider` plugin, otherwise you have to purify it with other FreeMote tools)
 
 ## Partial exported PSB
 Some PSBs are exported into 2 (or more) parts: usually head and body. You can drag & drop all files on FMV to load them at once, however the select order is critical.
