@@ -28,4 +28,4 @@ When drag & drop, select all files and then drag the non-Main part (head) on FMV
 
 `FreeMoteViewer head.psb body.psb`
 
-FreeMote will try to fix partial exported PSBs because they are likely to contains invalid metadata. If the display result seems to be wrong, you can disable the fix feature by `-nf` or `--no-fix`.
+FreeMote will try to fix partial exported PSBs because they are likely to contain invalid metadata. If the display result seems to be wrong, you can disable the fix feature by `-nf` or `--no-fix`.
