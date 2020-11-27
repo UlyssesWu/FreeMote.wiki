@@ -38,6 +38,12 @@ Print an EMT PSB. (for its initial state, most likely it looks strange)
 ### mdf
 Pack/Unpack MT19937 encrypted MDF. (FreeMote.Plugins required)
 
+### fix
+Apply some fix to PSB.
+
+#### MetadataBase
+Fix [metadata/base/motion] missing issue for partial exported PSBs.
+
 ## PsbDecompile
 Convert PSB to description jsons and resources.
 
