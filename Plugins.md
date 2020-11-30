@@ -1,5 +1,6 @@
 # Plugins
-You can write plugins to extend FreeMote. `FreeMote.Plugins` and `FreeMote.Plugins.Audio` are official plugins, and you can learn them to write your plugin. The official plugins are usually Windows only, so it's still possible to use FreeMote in other platforms without these plugins.
+You can write plugins to extend FreeMote. `FreeMote.Plugins` and `FreeMote.Plugins.x64` are official plugins, and you can learn them to write your plugin. The official plugins are usually Windows only, so it's still possible to use FreeMote in other platforms without these plugins. 
+All your plugins should reference `FreeMote.Psb` for `IPsbPlugin` interface.
 
 ## Image Formatter
 Image Formatter handles the conversion for special image formats (e.g. TLG).
