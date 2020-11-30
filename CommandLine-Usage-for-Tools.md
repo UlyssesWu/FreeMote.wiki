@@ -16,7 +16,7 @@ Round shift left.
 #### RGBA428
 _Shibuya Scramble!_
 
-Extend 2 bytes pixel to 4 bytes pixel.
+Extend 4-bit pixel to 8-bit pixel.
 
 #### RGBA2L8Grayscale
 Convert color to L8 style GrayScale.
