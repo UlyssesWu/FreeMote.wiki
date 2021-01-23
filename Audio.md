@@ -20,6 +20,7 @@ FreeMote
 └─Tools
         at9tool.exe
         xWMAEncode.exe
+        vagconv2.exe
 ```
 
 Currently, only audio with **single channel** is supported. I haven't receive any PSB sample with multiple channels audio. If you met one, please send it to me for research.
@@ -44,6 +45,15 @@ Decode: ✔Don't require External Tool
 Encode: ⚠Need External Tool
 
 Notes: You can set AT9 encode bitrate using `"At9BitRate": 60` in `resx.json` `Context`. By default FreeMote is using 96, which is the best quality for single channel audio. However some games is using `60` for a smaller size.
+
+## HEVAG
+External Tool: `vagconv2.exe` from PS4 SDK
+
+Decode: ✔Don't require External Tool
+
+Encode: ⚠Need External Tool
+
+Notes: HEVAG is a new version of VAG, used mainly in PSVita and PS4 games. Currently there is no plan to support old VAG (non-HE) files.
 
 ## OPUS (NX)
 Decode: ✔Don't require External Tool
