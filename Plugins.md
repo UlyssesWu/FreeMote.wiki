@@ -48,6 +48,9 @@ An Audio Formatter to convert between OPUS (used in NSwitch games) and WAV.
 ### FreeMote.At9
 An Audio Formatter to convert between AT9 (used in PS* games) and WAV.
 
+### FreeMote.Vag
+An Audio Formatter to convert between HEVAG (used in PSV/PS4 games) and WAV.
+
 ## KeyProvider
 KeyProvider is used to provide keys for encrypted (_impure_) PSBs. You can implement it via different strategies (database / finding in engine etc.).
 
