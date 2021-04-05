@@ -66,7 +66,7 @@ Link textures into an external texture (EMT) PSB.
 Re-compile an EMT PSB to another platform (e.g. from Win to Krkr).
 
 ### info-psb
-Pack files to info.psb.m & body.bin . (FreeMote.Plugins required) Currently cannot support files larger than 2GB.
+Pack files to info.psb.m & body.bin . (FreeMote.Plugins required)
 
 ### replace
 In-place Replace: replace the PSB's textures. Only works for pure PSBs with not compressed textures (RGBA8, RGBA4444).
