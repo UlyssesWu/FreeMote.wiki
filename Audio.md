@@ -59,3 +59,15 @@ Notes: HEVAG is a new version of VAG, used mainly in PSVita and PS4 games. Curre
 Decode: ✔Don't require External Tool
 
 Encode: ✔Don't require External Tool
+
+## ADPCM (NX)
+Decode: ✔Don't require External Tool
+
+Encode: ✔Don't require External Tool
+
+## ADPCM WAV (Windows)
+Decode: ✔Don't require External Tool
+
+Encode: ✔Don't require External Tool
+
+Notes: Windows Groove Music App is unable to play WAV (ADPCM). Use other players like FooBar2000 or Windows Media Player.
