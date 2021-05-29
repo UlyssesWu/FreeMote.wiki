@@ -30,14 +30,14 @@ Legends:
 - ⚠: Require external tools
 - ❌: No support
 
-## XWMA
+## XWMA (Windows)
 External Tool: `xWMAEncode.exe` from DX9 SDK
 
 Decode: ⚠Need External Tool to get WAV, otherwise extract XWMA file
 
 Encode: ⚠Need External Tool
 
-## AT9
+## AT9 (PS)
 External Tool: `at9tool.exe` from PS4 SDK
 
 Decode: ✔Don't require External Tool
@@ -46,7 +46,7 @@ Encode: ⚠Need External Tool
 
 Notes: You can set AT9 encode bitrate using `"At9BitRate": 60` in `resx.json` `Context`. By default FreeMote is using 96, which is the best quality for single channel audio. However some games is using `60` for a smaller size.
 
-## HEVAG
+## HEVAG (PS)
 External Tool: `vagconv2.exe` from PS4 SDK
 
 Decode: ✔Don't require External Tool
