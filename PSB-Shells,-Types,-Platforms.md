@@ -186,8 +186,8 @@ PSB for different platforms uses different resource formats.
 Spec ID: found in PSB object `(root)\spec`.
 
 Currently supported platforms (Spec ID/ FreeMote.PsbSpec): 
-* common: For unity
-* krkr: Kirikiri
+* common: Unity games
+* krkr: Kirikiri games
 * win: DirectX games
 * ems: WebGL games with emscripten
 * vita: PSV
