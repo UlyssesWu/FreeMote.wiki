@@ -64,7 +64,7 @@ Extensions: .psz
 ## Types
 PSBs for different purposes have different content structures. FreeMote identifies their types, extract and convert the contents to common formats.
 
-Type ID: found in PSB object `root\id`.
+Type ID: found in PSB object `(root)\id`.
 
 ### Archive
 Type ID: archive
