@@ -179,3 +179,17 @@ Type ID: font
 Extensions: .psb
 
 FreeMote.PsbType: `BmpFont`
+
+## Platforms
+PSB for different platforms uses different resource formats.
+
+Spec ID: found in PSB object `(root)\spec`.
+
+Currently supported platforms (Spec ID/ FreeMote.PsbSpec): 
+* common: For unity
+* krkr: Kirikiri
+* win: DirectX games
+* ems: WebGL games with emscripten
+* vita: PSV
+* ps4: PS4
+* nx: NSwitch
