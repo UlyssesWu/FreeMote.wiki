@@ -11,7 +11,7 @@ Structure:
 |Position|Content|Value|
 | ------ | ----- | :-: |
 |0|Signature|mdf\0|
-|4|size after unzip|(uint)|
+|4|original size|(uint)|
 |8|Zlib compress header|78 9C (fast) or 78 DA (optimal)|
 |10|Zlib compressed content||
 
@@ -43,7 +43,7 @@ Structure:
 |Position|Content|Value|
 | ------ | ----- | :-: |
 |0|Signature|mdf\0|
-|4|size after unzip|(uint)|
+|4|original size|(uint)|
 |8|Zlib compress header|78 9C (fast) or 78 DA (optimal)|
 |10|Zlib compressed content||
 
@@ -56,10 +56,45 @@ Solution:
 `PsBuild info-psb {json file}` (only for `archive` PSB)
 
 ### LZ4
+Compressed using LZ4 Frame. Can be directly decompressed with `lz4.exe` (with Frame support).
+
+Header: `0x184D2204` (LZ4 Frame header)
+
 Extensions: .lz4, .psb
 
+Solution:
+
+`EmtConvert pack -s LZ4 {file}`
+
+`PsbDecompile {file}`
+
+`PsBuild {file}`
+
 ### PSZ
+Bascially same as MDF(pure).
+
+Header: `PSZ\0`
+
 Extensions: .psz
+
+Structure:
+
+|Position|Content|Value|
+| ------ | ----- | :-: |
+|0|Signature|PSZ\0|
+|4|compressed size|(int)|
+|8|original size|(uint)|
+|12|none|(int)0|
+|16|Zlib compress header|78 9C (fast) or 78 DA (optimal)|
+|18|Zlib compressed content||
+
+Solution:
+
+`EmtConvert pack -s PSZ {file}`
+
+`PsbDecompile {file}`
+
+`PsBuild {file}`
 
 ## Types
 PSBs for different purposes have different content structures. FreeMote identifies their types, extract and convert the contents to common formats.
