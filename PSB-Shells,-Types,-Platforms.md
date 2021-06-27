@@ -193,3 +193,5 @@ Currently supported platforms (Spec ID/ FreeMote.PsbSpec):
 * vita: PSV
 * ps4: PS4
 * nx: NSwitch
+
+For EMT (motion) PSB, use `PsBuild port -p {specID}` to convert platforms between common, win, krkr. Other platforms will not be supported.
