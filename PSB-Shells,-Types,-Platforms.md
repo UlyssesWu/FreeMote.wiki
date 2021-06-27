@@ -1,0 +1,146 @@
+## Shells
+A PSB can be compressed/encrypted into a `Shell` type, and a `Shell` type can be decompressed/decrypted into a PSB (while PSB itself can still be encrypted). 
+
+### MDF (pure)
+Header: `mdf\0`
+
+Extensions: .mdf
+
+Structure:
+
+|Position|Content|Value|
+| ------ | ----- | :-: |
+|0|Signature|mdf\0|
+|4|size after unzip|(uint)|
+|8|Zlib compress header|78 9C (fast) or 78 DA (optimal)|
+|10|Zlib compressed content||
+
+Solution:
+
+`EmtConvert pack -s MDF {file}`
+
+`PsbDecompile {file}`
+
+`PsBuild {file}`
+
+### MDF (MT19937)
+Must be decrypted with a key (not the `PSB key`).
+
+Extensions: .m
+
+Key: hex string (length = 13), e.g. `523aad2de7132`, `38757621acf82`
+
+Seed: key + file name, e.g. `523aad2de7132font_info.psb.m`, `38757621acf82voice_info.psb.m`
+
+Seed is actually used for generating MT19937 decrypt stream, therefore you must keep file name correct if you just provide key (`-k`) instead of full seed (`-s`). 
+
+If you use `-k`, FreeMote just use the current file name. This may cause errors if you renamed the file.
+
+Header: `mdf\0`
+
+Structure:
+
+|Position|Content|Value|
+| ------ | ----- | :-: |
+|0|Signature|mdf\0|
+|4|size after unzip|(uint)|
+|8|Zlib compress header|78 9C (fast) or 78 DA (optimal)|
+|10|Zlib compressed content||
+
+Solution:
+
+`EmtConvert mdf {file} -k {key} -l 131`
+
+`PsbDecompile info-psb {file} -k {key} -l 131` (only for `archive` PSB)
+
+`PsBuild info-psb {json file}` (only for `archive` PSB)
+
+### LZ4
+Extensions: .lz4, .psb
+
+### PSZ
+Extensions: .psz
+
+## Types
+PSBs for different purposes have different content structures. FreeMote identifies their types, extract and convert the contents to common formats.
+
+Type ID: found in PSB object `root\id`.
+
+### Archive
+Type ID: archive
+
+Extensions: .psb.m (normal PSB with MDF(MT19937) shell)
+
+FreeMote.PsbType: `ArchiveInfo`
+
+#### {name}_info.psb.m
+Shell Type: MDF(MT19937)
+
+used as (file name/position/file length) index of `{name}_body.bin`
+
+Solution:
+`PsbDecompile info-psb {file} -k {key} -l 131`
+
+#### {name}_body.bin
+Plain combination of many PSB files. It's not directly handled by FreeMote tools (always use corresponding `info.psb.m`).
+
+Extensions: .bin
+
+Shell Type: MDF(MT19937)
+
+Solution:
+
+Automatically extracted when extracting `info.psb.m` with `PsbDecompile info-psb`.
+
+if use `PsbDecompile info-psb {file} -k {key} -l 131 -a`, all `psb.m` files in `body.bin` will be decompiled to json.
+
+`EmtConvert mdf {.m file} -k {key} -l 131` (for single .m file)
+
+### Script (Scn)
+Type ID: (none) (WTF M2?)
+
+Extensions: .scn
+
+FreeMote.PsbType: `Scn`
+
+### Image
+Type ID: image
+
+Extensions: .psb
+
+FreeMote.PsbType: `Tachie`
+
+### Images (Pimg)
+Type ID: (none)
+
+Extensions: .pimg
+
+FreeMote.PsbType: `Pimg`
+
+### Motion
+Type ID: motion
+
+Extensions: .psb, .mtn
+
+FreeMote.PsbType: `Motion`
+
+### Motion Source (Mmo)
+Type ID: motion
+
+Extensions: .mmo, .emtproj
+
+FreeMote.PsbType: `Mmo`
+
+### Sound Archive
+Type ID: sound_archive
+
+Extensions: .psb
+
+FreeMote.PsbType: `SoundArchive`
+
+### Font
+Type ID: font
+
+Extensions: .psb
+
+FreeMote.PsbType: `BmpFont`
