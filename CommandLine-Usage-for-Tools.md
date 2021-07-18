@@ -62,7 +62,7 @@ Unlink textures from an EMT PSB, get all textures and a PSB without textures ins
 ### info-psb
 Extract files from info.psb.m & body.bin . (FreeMote.Plugins required)
 
-`PsDecompile info-psb xxx_info.psb -k {key}`
+`PsDecompile info-psb xxx_info.psb.m -k {key}`
 
 ## PsBuild
 Convert description jsons and resources to PSB.
