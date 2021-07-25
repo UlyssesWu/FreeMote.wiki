@@ -53,6 +53,8 @@ Decode: ✔Don't require External Tool
 
 Encode: ⚠Need External Tool
 
+There are 3 variants of astcenc, you can just keep any one of them.
+
 ## Shell
 Many PSBs are compressed using different compression methods. Shell plugins are used to convert between PSB and shell types.
 
