@@ -2,6 +2,36 @@
 You can write plugins to extend FreeMote. `FreeMote.Plugins` and `FreeMote.Plugins.x64` are official plugins, and you can learn them to write your plugin. The official plugins are usually Windows only, so it's still possible to use FreeMote in other platforms without these plugins. 
 All your plugins should reference `FreeMote.Psb` for `IPsbPlugin` interface.
 
+Some plugin features require on some external tools, and FreeMote releases don't include them by default. If you want to use these features, read wiki carefully and find the tool you need by yourself, and put it into a `Tools` folder alongside the FreeMote tools. Your FreeMote directory should then look like this:
+
+```
+FreeMote
+│  FreeMote.LICENSE.txt
+│  FreeMoteViewer.exe
+│  ...
+│
+├─lib
+│      FreeMote.dll
+│      ...
+│
+├─Plugins
+│      FreeMote.YourCustomPlugin.dll
+│      ...
+│
+└─Tools
+        at9tool.exe
+        xWMAEncode.exe
+        vagconv2.exe
+        astcenc.exe
+        ...
+```
+
+Legends:
+
+* ✔: Support (without external tools)
+* ⚠: Require external tools
+* ❌: No support
+
 ## Image Formatter
 Image Formatter handles the conversion for special image formats (e.g. TLG).
 
@@ -13,6 +43,15 @@ An ImageFormatter plugin to enable TLG encode/decode support via **TlgLib** (by 
 With TLG plugin enabled, `PsbDecompile` will convert TLG to PNG when using `-e png` (TLG no longer kept), and `PsBuild` will convert PNG back to TLG when compiling.
 
 If TLG plugin is not available, FreeMote still uses managed TLG loader, which can only load(decode) TLG. `PsbDecompile` will generate both TLG and PNG when using `/ep` (TLG images are referred in Json and PNG images are references for you), and `PsBuild` still uses TLG when compiling.
+
+### FreeMote.Astc
+Used to encode ASTC images. (external tool required)
+
+External Tool: astcenc ([Download here](https://github.com/ARM-software/astc-encoder/releases))
+
+Decode: ✔Don't require External Tool
+
+Encode: ⚠Need External Tool
 
 ## Shell
 Many PSBs are compressed using different compression methods. Shell plugins are used to convert between PSB and shell types.
@@ -39,17 +78,7 @@ Audio Formatter handles the conversion for special audio formats.
 
 The [VGAudio](https://github.com/Thealexbarney/VGAudio) library is used in FreeMote official audio plugins.
 
-### FreeMote.Xwma
-An Audio Formatter to convert between XWMA (used in DX games) and WAV.
-
-### FreeMote.NxOpus
-An Audio Formatter to convert between OPUS (used in NSwitch games) and WAV.
-
-### FreeMote.At9
-An Audio Formatter to convert between AT9 (used in PS* games) and WAV.
-
-### FreeMote.Vag
-An Audio Formatter to convert between HEVAG (used in PSV/PS4 games) and WAV.
+Read [Audio](https://github.com/UlyssesWu/FreeMote/wiki/Audio) for details.
 
 ## KeyProvider
 KeyProvider is used to provide keys for encrypted (_impure_) PSBs. You can implement it via different strategies (database / finding in engine etc.).
