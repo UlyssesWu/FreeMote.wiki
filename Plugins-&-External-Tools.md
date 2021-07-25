@@ -42,7 +42,7 @@ An ImageFormatter plugin to enable TLG encode/decode support via **TlgLib** (by 
 
 With TLG plugin enabled, `PsbDecompile` will convert TLG to PNG when using `-e png` (TLG no longer kept), and `PsBuild` will convert PNG back to TLG when compiling.
 
-If TLG plugin is not available, FreeMote still uses managed TLG loader, which can only load(decode) TLG. `PsbDecompile` will generate both TLG and PNG when using `/ep` (TLG images are referred in Json and PNG images are references for you), and `PsBuild` still uses TLG when compiling.
+If TLG plugin is not available, FreeMote still uses managed TLG loader, which can only load(decode) TLG. `PsbDecompile` will generate both TLG and PNG (TLG images are referred in json and PNG images are references for you), and `PsBuild` still uses TLG when compiling.
 
 ### FreeMote.Astc
 Used to encode ASTC images. (external tool required)
