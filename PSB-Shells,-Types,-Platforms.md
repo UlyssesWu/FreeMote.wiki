@@ -44,8 +44,8 @@ Structure:
 | ------ | ----- | :-: |
 |0|Signature|mdf\0|
 |4|original size|(uint)|
-|8|Zlib compress header|78 9C (fast) or 78 DA (optimal)|
-|10|Zlib compressed content||
+|8|Zlib compress header|(Encrypted)|
+|10|Zlib compressed content|(Encrypted)|
 
 Solution:
 
