@@ -34,7 +34,7 @@ Seed: key + file name, e.g. `523aad2de7132font_info.psb.m`, `38757621acf82voice_
 
 Seed is actually used for generating MT19937 decrypt stream, therefore you must keep file name correct if you just provide key (`-k`) instead of full seed (`-s`). 
 
-If you use `-k`, FreeMote just use the current file name. This may cause errors if you renamed the file.
+If you use `-k`, FreeMote just uses the current file name. This may cause errors if you renamed the file.
 
 Header: `mdf\0`
 
