@@ -1,3 +1,5 @@
+For every tool, use `-h` to get help.
+
 ## EmtConvert
 Encrypt/Decrypt a PSB, must specify the key. 
 
