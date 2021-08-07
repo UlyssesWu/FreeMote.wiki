@@ -13,7 +13,7 @@ For example, you can set `CryptKey` in `resx.json`, and the PSB will be encrypte
 
 ## Picture Resource
 PsBuild identifies pictures' format by their file extensions and convert common picture formats to the format PSB used. 
-For TLG image support, read [[Plugins]] for more details.
+For TLG image support, read Plugins wiki for more details.
 
 ## Link
 External Texture PSB is a kind of PSB whose resources are not contained in PSB itself. Since FreeMote Viewer is using DX SDK which can not support such PSB, there is a `Link` feature in PsBuild to embed textures into an external texture PSB and make it a normal (texture embedded) PSB. Texture names should be something like `sample_tex000.png`.
