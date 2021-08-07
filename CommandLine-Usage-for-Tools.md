@@ -75,7 +75,7 @@ Link textures into an external texture (EMT) PSB.
 `PsBuild link sample.psb tex000.png tex001.png`
 
 ### port
-Re-compile an EMT PSB to another platform (e.g. from Win to Krkr).
+Re-compile an EMT PSB to another platform (e.g. from KRKR to Win).
 
 `PsBuild port -p win sample-krkr.psb`
 
