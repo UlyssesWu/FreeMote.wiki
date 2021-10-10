@@ -2,7 +2,7 @@
 **PsbDecompile** is a tool to convert _pure_ PSB to description jsons and resources.
 
 ## Pure PSB
-PSB, especially EMT PSB, can be encrypted. **Pure PSB** means **unencrypted** PSB. For EMT PSB, with a valid key you can use `EmtConvert`(FreeMote) or `emote_conv` to convert an encrypted PSB to a pure PSB. `FreeMote.Purify`(unreleased) can _purify_ it without key.
+PSB, especially EMT PSB, can be encrypted. **Pure PSB** means **unencrypted** PSB. For EMT PSB, with a valid **key** you can use `EmtConvert`(FreeMote) or `emote_conv` to convert an encrypted PSB to a pure PSB. `FreeMote.Purify`(unreleased) can _purify_ it without key.
 
 PsbDecompile usually only works for pure PSBs. Therefore, you should convert your PSB to pure PSB using `EmtConvert` and a valid key. However, with the new *Dullahan* loading feature introduced in v1.3, it will also try to load PSBs which (only) bodies are pure.
 
