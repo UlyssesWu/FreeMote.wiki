@@ -1,4 +1,4 @@
-For every tool, use `-h` to get help.
+For every tool, use `-h` (`--help` for FreeMoteViewer) to get help.
 
 ## EmtConvert
 Encrypt/Decrypt a PSB, must specify the key. 
