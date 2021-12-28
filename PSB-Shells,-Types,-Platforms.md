@@ -2,6 +2,8 @@
 A PSB can be compressed/encrypted into a `Shell` type, and a `Shell` type can be decompressed/decrypted into a PSB (while PSB itself can still be encrypted). 
 
 ### MDF (pure)
+M2 DeFlate file.
+
 Header: `mdf\0`
 
 Extensions: .mdf
@@ -23,7 +25,16 @@ Solution:
 
 `PsBuild {file}`
 
-### MDF (MT19937)
+
+### MFL
+M2 FastLz file.
+
+Same as MDF, but use LZ77 (fastlz) instead of deflate (zlib). There is also a MT19937 version of MFL.
+
+Header: `mfl\0`
+
+
+### MDF/MFL (MT19937)
 Must be decrypted with a key (not the `PSB key`).
 
 Extensions: .m
@@ -36,7 +47,7 @@ Seed is actually used for generating MT19937 decrypt stream, therefore you must 
 
 If you use `-k`, FreeMote just uses the current file name. This may cause errors if you renamed the file.
 
-Header: `mdf\0`
+Header: `mdf\0` or `mfl\0`
 
 Structure:
 
@@ -190,8 +201,11 @@ Currently supported platforms (Spec ID/ FreeMote.PsbSpec):
 * krkr: Kirikiri games
 * win: DirectX games
 * ems: WebGL games with emscripten
+* psp: PSP
 * vita: PSV
 * ps4: PS4
 * nx: NSwitch
+* citra: 3DS
+* and: Android
 
 For EMT (motion) PSB, use `PsBuild port -p {specID}` to convert platforms between common, win, krkr, ems. Other platforms will not be supported.
