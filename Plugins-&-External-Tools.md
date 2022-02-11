@@ -64,10 +64,13 @@ A Shell plugin to enable LZ4 shell support.
 [LZ4.Frame](https://github.com/UlyssesWu/LZ4.Frame) is a managed LZ4 Frame compress/decompress lib based on lz4net, developed mainly for FreeMote.Lz4. It has been replaced now.
 
 ### FreeMote.Mdf
-A Shell plugin to enable MDF shell support. MDF type is used mainly on MMO.
+A Shell plugin to enable MDF (M2 DeFlate) shell support.
+
+### FreeMote.Mfl
+A Shell plugin to enable MFL (M2 FastLz) shell support.
 
 ### FreeMote.Psz
-A Shell plugin to enable PSZ shell support.
+A Shell plugin to enable PSZ (Packaged Struct Zlib-compressed) shell support.
 
 ### FreeMote.Psp
 A Shell plugin to enable PSP shell support. Decompression method by @morkt.
