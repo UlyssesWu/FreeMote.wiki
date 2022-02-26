@@ -9,3 +9,15 @@
 If your PSB is encrypted, find the key and decrypt it with EmtConvert or PsbDecompile.
 
 * https://github.com/UlyssesWu/FreeMote/wiki/PsbDecompile#pure-psb
+
+### I edited and replaced the picture, and the compiled PSB looks wrong
+
+You must keep the image format unchanged. For example, if the extracted image is 24bpp, you should keep it 24bpp after modified.
+Otherwise, you will get a warning when compiling:
+
+> [WARN] Validation failed when linking xxx.png . Data length check failed: Loaded content size = 16777216, expected size = 2097152
+
+This will lead to a wrong display for recompiled PSB.
+
+* https://github.com/UlyssesWu/FreeMote/issues/66#issuecomment-898904518
+* https://github.com/UlyssesWu/FreeMote/issues/74
