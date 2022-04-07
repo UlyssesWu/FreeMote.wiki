@@ -36,9 +36,9 @@ by [@GMMan](https://github.com/GMMan) (Yukai Li)
 
 https://gitlab.com/modmyclassic/sega-mega-drive-mini/marchive-batch-tool/-/blob/master/psb_v4.md
 
-Great thanks to @GMMan (Yukai Li) for the detailed document of PSB format, even including the PSBv1 things which are not supported by FreeMote,
+Great thanks to @GMMan (Yukai Li) for the detailed document of PSB format, 
 
-and the [Trie form](https://gitlab.com/modmyclassic/sega-mega-drive-mini/marchive-batch-tool/-/blob/master/psb_v4.md#322-trie-form) algorithm!
+even including the PSBv1 things which are not supported by FreeMote, and the [Trie form](https://gitlab.com/modmyclassic/sega-mega-drive-mini/marchive-batch-tool/-/blob/master/psb_v4.md#322-trie-form) algorithm explanation!
 
 [MArchiveBatchTool](https://github.com/farmerbb/RED-Project/wiki/Castlevania-Anniversary-Collection) (the CLI tool of GMWare.M2) is a replacement of FreeMote `PsbDecompile/PsBuild info-psb` feature.
 
