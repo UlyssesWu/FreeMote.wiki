@@ -196,7 +196,7 @@ Type ID: map
 
 Extensions: .psb(.m)
 
-FreeMote.PsbType: Map
+FreeMote.PsbType: `Map`
 
 ## Platforms
 PSB for different platforms uses different resource formats.
