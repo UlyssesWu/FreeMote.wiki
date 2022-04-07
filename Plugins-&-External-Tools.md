@@ -69,11 +69,14 @@ A Shell plugin to enable MDF (M2 DeFlate) shell support.
 ### FreeMote.Mfl
 A Shell plugin to enable MFL (M2 FastLz) shell support.
 
+### FreeMote.Mzs
+A Shell plugin to enable MZS (M2 ZStandard) shell support.
+
 ### FreeMote.Psz
 A Shell plugin to enable PSZ (Packaged Struct Zlib-compressed) shell support.
 
 ### FreeMote.Psp
-A Shell plugin to enable PSP shell support. Decompression method by @morkt.
+A Shell plugin to enable PSP (LZSS) shell support. Decompression method by @morkt.
 
 ### FreeMote.Psd
 A Shell plugin to convert EMT PSB to Photoshop PSD. The output PSD is licensed under CC BY-NC-SA 4.0. You have to keep my name and no commercial usage allowed. If you use the output PSD to make models (E-mote/Live2D/Spine etc.), **you can NOT sell them or use them for profit**.
