@@ -26,12 +26,12 @@ Solution:
 `PsBuild {file}`
 
 
-### MFL
-M2 FastLz file.
+### MFL/MZS
+M2 FastLz/ZStandard file.
 
-Same as MDF, but use LZ77 (fastlz) instead of deflate (zlib). There is also a MT19937 version of MFL.
+Same as MDF, but use LZ77 (fastlz) or ZStandard instead of deflate (zlib). There is also a MT19937 version of MFL.
 
-Header: `mfl\0`
+Header: `mfl\0` or `mzs\0`
 
 
 ### MDF/MFL (MT19937)
