@@ -38,7 +38,9 @@ Pack/Unpack PSBs to/from shell such as mdf, lz4 etc. (FreeMote.Plugins required)
 Print an EMT PSB. (for its initial state, most likely it looks strange)
 
 ### mdf
-Pack/Unpack MT19937 encrypted MDF. (FreeMote.Plugins required)
+Pack/Unpack **MT19937 encrypted** MDF. (FreeMote.Plugins required)
+
+This is for encrypted MDF. For normal compressed MDF/MFL/MZS files, use `pack -s <ShellType>` command.
 
 ### fix
 Apply some fix to PSB.
