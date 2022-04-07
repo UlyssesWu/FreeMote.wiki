@@ -22,5 +22,42 @@ The following tools' names are inspired by programming tools:
 * PsBuild <- MsBuild
 * EmtMake <- cmake/nmake
 
+## PSB related tools/articles
+
+### psbtools
+by [@number201724](https://github.com/number201724/psbfile)
+
+https://github.com/number201724/psbfile
+
+FreeMote was made as a replacement of @number201724's psbtools at first (Now it's more than that). Much thanks to him.
+
+### GMWare.M2 and M2 PSB File Format Specification, version 4
+by [@GMMan](https://github.com/GMMan) (Yukai Li)
+
+https://gitlab.com/modmyclassic/sega-mega-drive-mini/marchive-batch-tool/-/blob/master/psb_v4.md
+
+Great thanks to @GMMan (Yukai Li) for the detailed document of PSB format, even including the PSBv1 things which are not supported by FreeMote,
+
+and the [Trie form](https://gitlab.com/modmyclassic/sega-mega-drive-mini/marchive-batch-tool/-/blob/master/psb_v4.md#322-trie-form) algorithm!
+
+[MArchiveBatchTool](https://github.com/farmerbb/RED-Project/wiki/Castlevania-Anniversary-Collection) (the CLI tool of GMWare.M2) is a replacement of FreeMote `PsbDecompile/PsBuild info-psb` feature.
+
+Try it if FreeMote is not working, and please report issues here with file samples so I can catch it up here.
+
+Currently (v3.2.1) I don't use any code from `GMWare.M2` due to license problem, 
+
+but I will refer to it and add some missing features to FreeMote, so I really appreciate @GMMan for his work.
+
+Note: FreeMote `info-psb` packing/unpacking support is added since [v1.9.3](https://github.com/UlyssesWu/FreeMote/commit/56bedcdf2b63bf47e3ce90fb817eef22bb047250) (2019-07-07).
+
+### vgmstream
+by [@bnnm](https://github.com/bnnm) and other developers
+
+https://github.com/bnnm/vgmstream/wiki/psb.m
+
+vgmstream allows you to directly play many audios in PSB (or psb.m) files (`sound_archive` type). Thanks for mentioning FreeMote.
+
+You can unpack/repack these audios with FreeMote tools. See https://github.com/UlyssesWu/FreeMote/wiki/Audio
+
 ---
 FreeMote is developed by **[Ulysses](https://github.com/UlyssesWu)** from [Project AZUSA](https://github.com/Project-AZUSA) and [Independent Galgrammer](https://github.com/galgrammer)
