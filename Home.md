@@ -4,11 +4,6 @@ Type `-h` command for tools' instructions. For example, if you don't know how to
 
 You're welcomed to share me (via email) EMT PSBs for research and my collection!
 
-
-Besides the instruction here, you can also read following instructions by others:
-
-* [How To Translate Kirikiri/KRKRZ Based VN Games](https://track6.mixtape.moe/borxdo.pdf) by @[0xh3LL0](https://github.com/0xh3LL0)
-
 If you've used it in a project, I'd be glad to know!
 
 ## Trivials
