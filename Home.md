@@ -1,10 +1,16 @@
 **FreeMote** is a set of tool libs for Packaged Struct Binary (PSB) format (including PSB/MDF/PIMG/SCN etc.).
 
-Type `-h` command for tools' instructions. For example, if you don't know how to use PsBuild, just type `PsBuild -h`; If you don't understand PsBuild "info-psb" command (what's that or how to use that), type `PsBuild info-psb -h`. 
-
 You're welcomed to share me (via email) EMT PSBs for research and my collection!
 
 If you've used it in a project, I'd be glad to know!
+
+## Guide for rookies
+* Drag and drop a xxx.psb/xxx.scn/xxx.pimg file to `PsbDecompile.exe` to get json files and images.
+* Drag and drop a xxx.json file (you got from `PsbDecompile.exe`) to `PsBuild.exe` to get a PSB file.
+* Drag and drop a dx_xxx.psb file (you got from some galgames) to `FreeMoteViewer.exe` to view it.
+* For other operations, you must learn how to use CMD or Windows Terminal first.
+
+Type `<tool_name.exe> -h` command in CMD or WT for tools' instructions. For example, if you don't know how to use PsBuild, just type `PsBuild -h` and press Enter; If you don't understand PsBuild "info-psb" command (what's that or how to use that), type `PsBuild info-psb -h` and press Enter. 
 
 ## Trivials
 *EMT* referred in this repo is a short for "い(**E**)もう(Mou)と(To)". It definitely not represents for something like Emilia Maji Tenshi or Emotional Motion Technology.
