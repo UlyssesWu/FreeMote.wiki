@@ -9,6 +9,7 @@ If you've used it in a project, I'd be glad to know!
 * Drag and drop a xxx.json file (you got from `PsbDecompile.exe`) to `PsBuild.exe` to get a PSB file.
 * Drag and drop a dx_xxx.psb file (you got from some galgames) to `FreeMoteViewer.exe` to view it.
 * For other operations, you must learn how to use CMD or Windows Terminal first.
+* Keep in mind that there is no "double-click" or keyboard input involved in a "drag and drop" operation.
 
 Type `<tool_name.exe> -h` command in CMD or WT for tools' instructions. For example, if you don't know how to use PsBuild, just type `PsBuild -h` and press Enter; If you don't understand PsBuild "info-psb" command (what's that or how to use that), type `PsBuild info-psb -h` and press Enter. 
 
