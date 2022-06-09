@@ -1,68 +1,5 @@
 For every tool, use `-h` (`--help` for FreeMoteViewer) to get help.
 
-## EmtConvert
-Encrypt/Decrypt a PSB, must specify the key. 
-
-### pixel
-When you extract images from other tools, and images' color looks wrong, use this to convert images to make pixels looks right.
-
-#### Switch02
-For every 4 bytes, switch byte [0] [2].
-
-#### ROR
-Round shift right.
-
-#### ROL
-Round shift left.
-
-#### RGBA428
-_Shibuya Scramble!_
-
-Extend 4-bit pixel to 8-bit pixel.
-
-#### RGBA2L8Grayscale
-Convert color to L8 style GrayScale.
-
-#### Untile
-
-#### Unswizzle
-
-#### Tile
-
-#### Swizzle
-
-### pack
-Pack/Unpack PSBs to/from shell such as mdf, lz4 etc. (FreeMote.Plugins required)
-
-```
-Usage:  pack [options] <PSB>
-
-Arguments:
-  PSB                 MDF/PSB Paths
-
-Options:
-  -s|--shell <SHELL>  Set shell type. No need to specify if unpack
-
-Example:
-  EmtConvert pack -s LZ4 sample.psb
-```
-
-Officially supported shell types (in `FreeMote.Plugins`): MDF,LZ4,PSZ,MFL
-
-### print
-Print an EMT PSB. (for its initial state, most likely it looks strange)
-
-### mdf
-Pack/Unpack **MT19937 encrypted** MDF. (FreeMote.Plugins required)
-
-This is for encrypted MDF. For normal compressed MDF/MFL/MZS files, use `pack -s <ShellType>` command.
-
-### fix
-Apply some fix to PSB.
-
-#### MetadataBase
-Fix [metadata/base/motion] missing issue for partial exported PSBs.
-
 ## PsbDecompile
 Convert PSB to description jsons and resources.
 
@@ -220,6 +157,71 @@ Hint:
   Use correct order: always try to put the Main part at last (body is the Main part comparing to head)!
   If you're picking multiple files from file explorer and drag&drop to Viewer, drag the non-Main part.
 ```
+
+
+## EmtConvert
+Encrypt/Decrypt a PSB, must specify the key. 
+
+### pixel
+When you extract images from other tools, and images' color looks wrong, use this to convert images to make pixels looks right.
+
+#### Switch02
+For every 4 bytes, switch byte [0] [2].
+
+#### ROR
+Round shift right.
+
+#### ROL
+Round shift left.
+
+#### RGBA428
+_Shibuya Scramble!_
+
+Extend 4-bit pixel to 8-bit pixel.
+
+#### RGBA2L8Grayscale
+Convert color to L8 style GrayScale.
+
+#### Untile
+
+#### Unswizzle
+
+#### Tile
+
+#### Swizzle
+
+### pack
+Pack/Unpack PSBs to/from shell such as mdf, lz4 etc. (FreeMote.Plugins required)
+
+```
+Usage:  pack [options] <PSB>
+
+Arguments:
+  PSB                 MDF/PSB Paths
+
+Options:
+  -s|--shell <SHELL>  Set shell type. No need to specify if unpack
+
+Example:
+  EmtConvert pack -s LZ4 sample.psb
+```
+
+Officially supported shell types (in `FreeMote.Plugins`): MDF,LZ4,PSZ,MFL
+
+### print
+Print an EMT PSB. (for its initial state, most likely it looks strange)
+
+### mdf
+Pack/Unpack **MT19937 encrypted** MDF. (FreeMote.Plugins required)
+
+This is for encrypted MDF. For normal compressed MDF/MFL/MZS files, use `pack -s <ShellType>` command.
+
+### fix
+Apply some fix to PSB.
+
+#### MetadataBase
+Fix [metadata/base/motion] missing issue for partial exported PSBs.
+
 
 ## EmtMake
 Convert EMT PSB to MMO project file.
