@@ -124,6 +124,7 @@ To unpack/repack, always use `PsbDecompile info-psb xxx_info.psb.m` or `PsBuild 
 * `PsBuild xxx_info.psb.m.json`: Only generate `xxx_info.psb.m`, `xxx_body.bin` will not be built.
 * `PsBuild info-psb xxx_info.psb.m.json`: Generate both `xxx_info.psb.m` and `xxx_body.bin`.
 * You can not unpack/repack `xxx_body.bin` without `xxx_info.psb.m`!
+* Same logic for `PsbDecompile` and `PsbDecompile info-psb`.
 
 #### {name}_info.psb.m
 Shell Type: MDF(MT19937)
