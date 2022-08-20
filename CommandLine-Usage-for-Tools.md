@@ -211,10 +211,10 @@ Officially supported shell types (in `FreeMote.Plugins`): MDF,LZ4,PSZ,MFL
 ### print
 Print an EMT PSB. (for its initial state, most likely it looks strange)
 
-### mdf
+### mpack
 Pack/Unpack **MT19937 encrypted** MDF. (FreeMote.Plugins required)
 
-This is for encrypted MDF. For normal compressed MDF/MFL/MZS files, use `pack -s <ShellType>` command.
+This is for MT19937 encrypted shells. For normal compressed MDF/MFL/MZS files, use `pack -s <ShellType>` command.
 
 ### fix
 Apply some fix to PSB.
