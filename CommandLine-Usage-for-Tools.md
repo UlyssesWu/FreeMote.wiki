@@ -190,6 +190,8 @@ Convert color to L8 style GrayScale.
 
 #### Swizzle
 
+#### Flip
+
 ### pack
 Pack/Unpack PSBs to/from shell such as mdf, lz4 etc. (FreeMote.Plugins required)
 
