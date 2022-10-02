@@ -5,6 +5,7 @@ You're welcomed to share me (via email) EMT PSBs for research and my collection!
 If you've used it in a project, I'd be glad to know!
 
 ## Guide for rookies
+* Make sure you have **.NET Framework 4.8** installed.
 * Drag and drop a xxx.psb/xxx.scn/xxx.pimg file to `PsbDecompile.exe` to get json files and images.
 * Drag and drop a xxx.json file (you got from `PsbDecompile.exe`) to `PsBuild.exe` to get a PSB file.
 * Drag and drop a dx_xxx.psb file (you got from some galgames) to `FreeMoteViewer.exe` to view it.
