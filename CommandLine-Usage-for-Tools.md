@@ -32,9 +32,9 @@ Example:
 ### info-psb
 Extract files from info.psb.m & body.bin . (FreeMote.Plugins required)
 
-Do NOT try open `.bin` files with FreeMote. Always use the associated `.info.psb.m` files.
+Do NOT try open `.bin` files with FreeMote. Always use the associated `_info.psb.m` files.
 
-`PsDecompile info-psb xxx_info.psb.m -k {key}`
+`PsDecompile info-psb xxx_info.psb.m -k {key} -a`
 
 ```
 Usage:  info-psb [options] <PSB>
