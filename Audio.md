@@ -66,8 +66,12 @@ Decode: ✔Don't require External Tool
 Encode: ✔Don't require External Tool
 
 ## ADPCM WAV (Windows)
+External Tool: `ffmpeg.exe`
+
 Decode: ✔Don't require External Tool
 
 Encode: ✔Don't require External Tool
 
 Notes: Windows Groove Music App is unable to play WAV (ADPCM). Use other players like FooBar2000 or Windows Media Player.
+
+You can use ffmpeg manually to convert ADPCM WAV to common PCM WAV and vice versa.
