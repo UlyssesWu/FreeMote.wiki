@@ -43,7 +43,7 @@ Key: hex string (length = 13 for most cases, can be different for Android games)
 
 Seed: key + file name, e.g. `523aad2de7132font_info.psb.m`, `38757621acf82voice_info.psb.m`
 
-Seed is actually used for generating MT19937 decrypt stream, therefore you must keep file name correct if you just provide key (`-k`) instead of full seed (`-s`). 
+Seed is actually used for generating MT19937 decrypt stream, therefore you must **keep file name correct** if you just provide key (`-k`) instead of full seed (`-s`). e.g. `motion_info.psb.m` is a good name while `motion_info_bak.psb.m` is bad because you should never change it.
 
 If you use `-k`, FreeMote just uses the current file name. This may cause errors if you renamed the file.
 
