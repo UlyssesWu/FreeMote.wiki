@@ -213,7 +213,10 @@ Example:
 Officially supported shell types (in `FreeMote.Plugins`): MDF,LZ4,PSZ,MFL
 
 ### print
-Print an EMT PSB. (for its initial state, most likely it looks strange)
+Print a motion (EMT or non-EMT) PSB. (for its initial state; accuracy is not guaranteed; it may looks strange)
+
+For EMT PSB, this will output one single image.
+For other motion PSB, this will output images for every motion inside.
 
 ### mpack
 Pack/Unpack **MT19937 encrypted** MDF. (FreeMote.Plugins required)
