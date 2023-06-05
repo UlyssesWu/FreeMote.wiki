@@ -23,7 +23,7 @@ FreeMote
         vagconv2.exe
 ```
 
-Currently, only audio with **single channel** is supported. I haven't receive any PSB sample with multiple channels audio. If you met one, please send it to me for research.
+Currently, only audio with **single channel** is supported. I haven't received any PSB sample with multiple channels audio. If you met one, please send it to me for research.
 
 Legends:
 - ✔: Support (without external tools)
