@@ -212,7 +212,8 @@ Example:
 
 Officially supported shell types (in `FreeMote.Plugins`): MDF,LZ4,PSZ,MFL
 
-Special shell type: use shell type `PSD` to convert EMT PSB to PSD (not accurate and no plan to improve); also support pimg <-> PSD.
+Special shell type: use shell type `PSD` to convert EMT PSB to PSD (not accurate and no plan to improve); 
+also support pimg <-> PSD: `EmtConvert pack -s PSD xxx.pimg`; `EmtConvert pack -s PSD xxx.pimg.psd`
 
 ### print
 Print a motion (EMT or non-EMT) PSB. (for its initial state; accuracy is not guaranteed; it may looks strange)
