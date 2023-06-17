@@ -184,6 +184,9 @@ Extend 4-bit pixel to 8-bit pixel.
 #### RGBA2L8Grayscale
 Convert color to L8 style GrayScale.
 
+#### TLG
+PNG <-> TLG image conversion.
+
 #### Untile
 
 #### Unswizzle
