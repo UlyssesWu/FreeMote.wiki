@@ -26,12 +26,12 @@ Solution:
 `PsBuild {file}`
 
 
-### MFL/MZS
-M2 FastLz/ZStandard file.
+### MFL/MZS/MXB
+M2 FastLz/ZStandard/XMemCompress file.
 
-Same as MDF, but use LZ77 (fastlz) or ZStandard instead of deflate (zlib). There is also a MT19937 version of MFL.
+Same as MDF, but use LZ77 (fastlz) or ZStandard or XMemCompress (MS Xbox) instead of deflate (zlib). They can also be applied with MT19937 stream encryption.
 
-Header: `mfl\0` or `mzs\0`
+Header: `mfl\0`, `mzs\0`, `mxb\0`
 
 
 ### MDF/MFL (MT19937)
