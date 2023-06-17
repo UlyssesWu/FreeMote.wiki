@@ -60,7 +60,7 @@ Structure:
 
 Solution:
 
-`EmtConvert mdf {file} -k {key} -l 131` note: -l (length) is the key buffer length (how many bytes generated from a key), usually 131, but could be any other value especially for Android games
+`EmtConvert mpack {file} -k {key} -l 131` note: -l (length) is the key buffer length (how many bytes generated from a key), usually 131, but could be any other value especially for Android games
 
 `PsbDecompile info-psb {file} -k {key} -l 131` (only for `archive` PSB)
 
