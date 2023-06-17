@@ -34,7 +34,7 @@ Same as MDF, but use LZ77 (fastlz) or ZStandard or XMemCompress (MS Xbox) instea
 Header: `mfl\0`, `mzs\0`, `mxb\0`
 
 
-### MDF/MFL (MT19937)
+### MT19937 MDF/MFL/MZS/MXB
 Must be decrypted with a key (not the `PSB key`).
 
 Extensions: .m
@@ -47,7 +47,7 @@ Seed is actually used for generating MT19937 decrypt stream, therefore you must 
 
 If you use `-k`, FreeMote just uses the current file name. This may cause errors if you renamed the file.
 
-Header: `mdf\0` or `mfl\0`
+Header: `mdf\0` (`mfl\0` etc.)
 
 Structure:
 
