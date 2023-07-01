@@ -9,6 +9,6 @@ PsbDecompile usually only works for pure PSBs. Therefore, you should convert you
 ## psbtools decompiler
 If you use parameter `-raw` in PsbDecompile, it will export raw resources just like psbtools `decompiler`, except the file extension differs (`.raw` in PsbDecompile / `.bin` in `decompiler`). 
 
-By default PsbDecompile always try to convert resources to a friendly format and name, but sometimes this will cause errors and the resources are not exported. At this time you can use `-raw` to make sure all resources are exported, in raw binary.
+By default PsbDecompile always try to convert resources to a friendly format and name, but sometimes this will cause errors and the resources are not exported. At this time you can use `-raw` to make sure all resources are exported, in raw binary. **If the extracted pictures look wrong, use `-raw` and decode images by yourself.**
 
 PsbDecompile uses `resx.json` as resource json. It keeps more information than `psbtools`' `res.json`. `PsBuild` accepts both formats, but `pcc` won't be able to compile PsbDecompile's result.
