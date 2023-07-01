@@ -6,7 +6,7 @@ PSB, especially EMT PSB, can be encrypted. **Pure PSB** means **unencrypted** PS
 
 PsbDecompile usually only works for pure PSBs. Therefore, you should convert your PSB to pure PSB using `EmtConvert` and a valid key. However, with the new *Dullahan* loading feature introduced in v1.3, it will also try to load PSBs which (only) bodies are pure.
 
-## psbtools decompiler
+## Resource Extract
 If you use parameter `-raw` in PsbDecompile, it will export raw resources just like psbtools `decompiler`, except the file extension differs (`.raw` in PsbDecompile / `.bin` in `decompiler`). 
 
 By default PsbDecompile always try to convert resources to a friendly format and name, but sometimes this will cause errors and the resources are not exported. At this time you can use `-raw` to make sure all resources are exported, in raw binary. **If the extracted images look wrong, use `-raw` and decode images by yourself.**
