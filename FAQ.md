@@ -23,3 +23,7 @@ This will lead to a wrong display for recompiled PSB.
 
 * https://github.com/UlyssesWu/FreeMote/issues/66#issuecomment-898904518
 * https://github.com/UlyssesWu/FreeMote/issues/74
+
+### How to edit PIMG (UI PSB)
+
+https://github.com/UlyssesWu/FreeMote/issues/109
