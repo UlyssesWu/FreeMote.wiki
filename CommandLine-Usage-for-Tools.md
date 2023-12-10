@@ -213,7 +213,7 @@ Example:
   EmtConvert pack -s LZ4 sample.psb
 ```
 
-Officially supported shell types (in `FreeMote.Plugins`): MDF,LZ4,PSZ,MFL
+Officially supported shell types (in `FreeMote.Plugins`): MDF,LZ4,PSZ,MFL,MXB
 
 Special shell type: use shell type `PSD` to convert EMT PSB to PSD (not accurate and no plan to improve); 
 also support pimg <-> PSD: `EmtConvert pack -s PSD xxx.pimg`; `EmtConvert pack -s PSD xxx.pimg.psd`
