@@ -55,6 +55,8 @@ Encode: ⚠Need External Tool
 
 Notes: HEVAG is a new version of VAG, used mainly in PSVita and PS4 games. Currently there is no plan to support old VAG (non-HE) files.
 
+HEVAG with 2 channels will be converted to Stereo WAV (Since v3.8).
+
 ## OPUS (NX)
 Decode: ✔Don't require External Tool
 
@@ -75,3 +77,8 @@ Encode: ✔Don't require External Tool
 Notes: Windows Groove Music App is unable to play WAV (ADPCM). Use other players like FooBar2000 or Windows Media Player.
 
 You can use ffmpeg manually to convert ADPCM WAV to common PCM WAV and vice versa.
+
+## P16 (NX)
+Decode: ✔Don't require External Tool
+
+Encode: ✔Don't require External Tool
