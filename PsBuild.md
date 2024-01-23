@@ -16,7 +16,7 @@ PsBuild identifies pictures' format by their file extensions and convert common 
 For TLG image support, read Plugins wiki for more details.
 
 ## Link
-External Texture PSB is a kind of PSB whose resources are not contained in PSB itself. Since FreeMote Viewer is using DX SDK which can not support such PSB, there is a `Link` feature in PsBuild to embed textures into an external texture PSB and make it a normal (texture embedded) PSB. Some other features also requires textures to be embedded.
+External Texture PSB is a kind of PSB whose resources are not contained in PSB itself. Since FreeMote Viewer is using DX SDK which can not support such PSB, there is a `Link` feature in PsBuild to embed textures into an external texture PSB and make it a normal (texture embedded) PSB. Some other features also require textures to be embedded.
 Texture names should be something like `sample_tex000.png`.
 
 Example:
