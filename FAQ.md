@@ -2,7 +2,7 @@
 * https://github.com/UlyssesWu/FreeMote/issues/64
 * https://github.com/UlyssesWu/FreeMote/wiki/PSB-Shells,-Types,-Platforms#mdf-mt19937
 
-### My PSB file and texture images are separated, cannot opened by FreeMoteViewer
+### My PSB file and texture images are separated, cannot be opened by FreeMoteViewer
 * https://github.com/UlyssesWu/FreeMote/issues/65
 * https://github.com/UlyssesWu/FreeMote/wiki/PsBuild#link
 
