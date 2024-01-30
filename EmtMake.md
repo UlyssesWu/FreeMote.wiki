@@ -18,4 +18,4 @@ FreeMote EmtMake feature (including `MmoBuilder`) requires [CC-BY-NC-SA 4.0](htt
 1. Get an EMT Editor.
 2. Use EmtMake to convert PSB to MMO.
 3. Open MMO with EMT Editor, then figure out how to export images by yourself.
-4. If EMT Editor crashes, don't expect me fix it. You can submit samples though.
+4. If EMT Editor crashes, don't expect me to fix it. You can still submit samples though.
