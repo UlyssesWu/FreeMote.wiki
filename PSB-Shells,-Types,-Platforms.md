@@ -39,7 +39,7 @@ Must be decrypted with a key (not the `PSB key`).
 
 Extensions: .m
 
-Key: usually hex string (length = 13 for most cases, can be different for Android games, such as 9, and there could be any string rather than just hex), e.g. `523aad2de7132`, `38757621acf82`, `ae3bb93923bf8`, `Rj9Pegoh4`
+Key: usually hex string (length = 13 for most cases, can be different for M2 games, such as 9, and there could be any string rather than just hex), e.g. `523aad2de7132`, `38757621acf82`, `ae3bb93923bf8`, `Rj9Pegoh4`
 
 Seed: key + file name, e.g. `523aad2de7132font_info.psb.m`, `38757621acf82voice_info.psb.m`
 
@@ -60,7 +60,7 @@ Structure:
 
 Solution:
 
-`EmtConvert mpack {file} -k {key} -l 131` note: -l (length) is the key buffer length (how many bytes generated from a key), usually 131, but could be any other value especially for Android games (such as 97)
+`EmtConvert mpack {file} -k {key} -l 131` note: -l (length) is the key buffer length (how many bytes generated from a key), usually 131, but could be any other value especially for M2 games (such as 97)
 
 `PsbDecompile info-psb {file} -k {key} -l 131` (only for `archive` PSB)
 
