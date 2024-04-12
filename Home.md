@@ -1,6 +1,6 @@
-**FreeMote** is a set of tool libs for Packaged Struct Binary (PSB) format (including PSB/MDF/PIMG/SCN etc.).
+**FreeMote** is a set of tool libs for Packaged Struct Binary (PSB) format (including PSB/mdf/pimg/scn/info.psb.m etc.).
 
-You're welcomed to share me (via email) EMT PSBs for research and my collection!
+It's always welcomed to share me (via email) high quality EMT PSBs for research and my collection!
 
 If you've used it in a project, I'd be glad to know!
 
@@ -15,7 +15,7 @@ If you've used it in a project, I'd be glad to know!
 Type `<tool_name.exe> -h` command in CMD or Terminal for tools' instructions. For example, if you don't know how to use PsBuild, just type `PsBuild -h` and press Enter; If you don't understand PsBuild "info-psb" command (what's that or how to use that), type `PsBuild info-psb -h` and press Enter. 
 
 ## Trivials
-*EMT* referred in this repo is a short for "い(**E**)もう(Mou)と(To)". It definitely not represents for something like Emilia Maji Tenshi or Emotional Motion Technology.
+*EMT* referred in this repo is a short for "い(**E**)もう(Mou)と(To)". It definitely doesn’t represent for something like Emilia Maji Tenshi or Emotional Motion Technology.
 
 This library/tool is called **FreeMote**, please do not mention it as "Freemote" or "freemote".
 
@@ -32,7 +32,7 @@ by @number201724
 
 https://github.com/number201724/psbfile
 
-FreeMote was made as a replacement of @number201724's psbtools at first (Now it's more than that). Much thanks to him.
+FreeMote was made as a replacement of @number201724's psbtools at first (Now it's more than that). Many thanks to him.
 
 ### GMWare.M2 and M2 PSB File Format Specification, version 4
 by @GMMan (Yukai Li)
