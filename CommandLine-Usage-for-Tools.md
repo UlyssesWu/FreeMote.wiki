@@ -187,6 +187,8 @@ Convert color to L8 style GrayScale.
 #### TLG
 PNG <-> TLG image conversion.
 
+**You can also drag & drop tlg images to EmtConvert.exe to convert them to png images.**
+
 #### Untile
 
 #### Unswizzle
