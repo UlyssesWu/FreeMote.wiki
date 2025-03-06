@@ -62,7 +62,7 @@ Convert description jsons and resources to PSB.
 `PsBuild sample.psb.json`
 
 ### link
-Link textures into an external texture (EMT) PSB.
+Link textures into an external texture EMT PSB.
 
 `PsBuild link sample.psb tex000.png tex001.png`
 
