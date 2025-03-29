@@ -60,7 +60,7 @@ Structure:
 
 Solution:
 
-`EmtConvert mpack {file} -k {key} -l 131` note: -l (length) is the key buffer length (how many bytes generated from a key), usually 131, but could be any other value especially for M2 games (such as 97)
+`EmtConvert mpack {file} -k {key} -l 131` note: -l (length) is the key buffer length (how many bytes generated from a key), usually 131, but could be any other value especially for M2 games (such as 97, 64)
 
 `PsbDecompile info-psb {file} -k {key} -l 131` (only for `archive` PSB)
 
