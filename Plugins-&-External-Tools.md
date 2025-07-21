@@ -55,6 +55,15 @@ Encode: ⚠Need External Tool
 
 There are 3 variants of astcenc, you can just keep any one of them.
 
+### FreeMote.Bc7
+Used to encode BC7 images. (external tool required)
+
+External Tool: [bc7enc](https://github.com/richgel999/bc7enc_rdo) (bundled)
+
+Decode: ✔Don't require External Tool
+
+Encode: ⚠Need External Tool
+
 ## Shell
 Many PSBs are compressed using different compression methods. Shell plugins are used to convert between PSB and shell types.
 
