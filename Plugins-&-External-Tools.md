@@ -64,6 +64,8 @@ Decode: ✔Don't require External Tool
 
 Encode: ⚠Need External Tool
 
+Notes: You can set `"Bc7FastEncode": true` in `resx.json` `Context`. This will result in faster (~20%) encoding speed but lower image quality.
+
 ## Shell
 Many PSBs are compressed using different compression methods. Shell plugins are used to convert between PSB and shell types.
 
