@@ -119,7 +119,7 @@ Extensions: .psb.m (normal PSB with MDF(MT19937) shell)
 
 FreeMote.PsbType: `ArchiveInfo`
 
-To unpack/repack, always use `PsbDecompile info-psb xxx_info.psb.m` or `PsBuild info-psb xxx_info.psb.m.json` rather than `PsbDecompile info-psb xxx_info.psb` or `PsBuild xxx_info.psb.m.json`. It's DIFFERENT. And always keep file name correct (see [MDF(MT19937)](https://github.com/UlyssesWu/FreeMote/wiki/PSB-Shells,-Types,-Platforms#mdfmfl-mt19937) for reason).
+To unpack/repack, always use `PsbDecompile info-psb xxx_info.psb.m` or `PsBuild info-psb xxx_info.psb.m.json` rather than `PsbDecompile info-psb xxx_info.psb` or `PsBuild xxx_info.psb.m.json`. It's DIFFERENT. And always keep file name correct (see [MDF(MT19937)](https://github.com/UlyssesWu/FreeMote/wiki/PSB-Shells,-Types,-Platforms#mt19937-mdfmflmzsmxb) for reason).
 
 You have to find the key from the game's binary files. It's **impossible** to get the key just from body.bin or info.psb.m files.
 
