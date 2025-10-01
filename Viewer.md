@@ -7,6 +7,14 @@ Drag & drop EMT PSB model file on this tool.
 
 Click `Motion` button to view character's animations.
 
+## EMT PSB
+FreeMote Viewer is only for EMT PSBs.
+
+EMT PSB is a sub type of Motion PSB. Not all Motion PSBs are EMT PSB. 
+
+Check the decompiled json, if there is no "metadata" with "bustControl" etc., it's not an EMT PSB, and won't be able to view.
+
+
 ## Supported models
 
 * pure PSBv2-v4
