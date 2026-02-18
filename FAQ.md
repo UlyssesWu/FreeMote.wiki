@@ -1,6 +1,6 @@
 ### What is the Key?
 There are 2 kinds of Key:
-* MT19937 (MDF) key: For `xxx_info.psb.m` and `xxx_body.bin`. Usually hex string (a 13 characters string for most cases, can be different for M2 games, such as 9, and there could be any string rather than just hex. the string's length here is not the Key Length), e.g. `523aad2de7132`, `38757621acf82`, `ae3bb93923bf8`, `Rj9Pegoh4`, `25G/xpvTbsb+6`. [See Also](https://github.com/UlyssesWu/FreeMote/wiki/PSB-Shells,-Types,-Platforms#mt19937-mdfmflmzsmxb) 
+* MT19937 (MDF) key: For `xxx_info.psb.m` and `xxx_body.bin`. Usually hex string (a 13 characters string for most cases, can be different for M2 games, such as 9, and there could be any characters rather than just hex. The string's length here is not related to Key Length), e.g. `523aad2de7132`, `38757621acf82`, `ae3bb93923bf8`, `Rj9Pegoh4`, `25G/xpvTbsb+6`. [See Also](https://github.com/UlyssesWu/FreeMote/wiki/PSB-Shells,-Types,-Platforms#mt19937-mdfmflmzsmxb) 
 * Emote key: For EMT (Motion) PSB, e.g. `dx_e-mote□□□制服a.psb`. Usually a number, e.g. `192918854`, `391022973`. [See Also](https://github.com/UlyssesWu/FreeMote/wiki/PsbDecompile#pure-psb)
 
 ### PsbDecompile failed for `.psb.m` files
