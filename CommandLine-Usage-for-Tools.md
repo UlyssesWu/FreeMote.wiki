@@ -22,7 +22,7 @@ Arguments:
   PSB                           PSB Path
 
 Options:
-  -o|--order <ORDER>            Set texture unlink order (ByName/ByOrder/Convention). Default=ByName
+  -od|--order <ORDER>            Set texture unlink order (ByName/ByOrder/Convention). Default=ByName
                                 Allowed values are: Convention, Name, Order
 
 Example:
@@ -74,7 +74,7 @@ Arguments:
   Textures               Texture Paths
 
 Options:
-  -o|--order <ORDER>     Set texture link order (Name/Order/Convention). Default=Name
+  -od|--order <ORDER>     Set texture link order (Name/Order/Convention). Default=Name
                          Allowed values are: Convention, Name, Order
 
 Example:
