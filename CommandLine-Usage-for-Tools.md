@@ -78,7 +78,7 @@ Options:
                          Allowed values are: Convention, Name, Order
 
 Example:
-  PsBuild link -o Order sample.psb tex000.png tex001.bmp
+  PsBuild link -od Order sample.psb tex000.png tex001.bmp
 ```
 
 ### port
