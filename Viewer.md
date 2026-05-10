@@ -22,6 +22,8 @@ Check the decompiled json, if there is no "metadata" with "bustControl" etc., it
 * compressed PSB (via `Plugins/PsbShell`)
 * partial exported PSBs
 
+For external texture PSBs, read: https://github.com/UlyssesWu/FreeMote/wiki/PsBuild#link
+
 ## Unsupported models
 
 * impure PSBv2 (unless you have a proper `IPsbKeyProvider` plugin, otherwise you have to purify it with other FreeMote tools)
