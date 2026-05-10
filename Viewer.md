@@ -22,7 +22,7 @@ Check the decompiled json, if there is no "metadata" with "bustControl" etc., it
 * compressed PSB (via `Plugins/PsbShell`)
 * partial exported PSBs
 
-For external texture PSBs, read: https://github.com/UlyssesWu/FreeMote/wiki/PsBuild#link
+For external texture PSBs, you must [link](https://github.com/UlyssesWu/FreeMote/wiki/PsBuild#link) textures into PSB first.
 
 ## Unsupported models
 
