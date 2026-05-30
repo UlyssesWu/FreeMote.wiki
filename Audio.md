@@ -44,7 +44,7 @@ Decode: ✔Don't require External Tool
 
 Encode: ⚠Need External Tool
 
-Notes: You can set AT9 encode bitrate using `"At9BitRate": 60` in `resx.json` `Context`. By default FreeMote is using 96, which is the best quality for single channel audio. However some games is using `60` for a smaller size.
+Notes: You can set AT9 encode bitrate using `"At9BitRate": 60` in `resx.json` `Context`. By default FreeMote is using 96, which is the best quality for single channel audio. However some games are using `60` for a smaller size.
 
 ## HEVAG (PS)
 External Tool: `vagconv2.exe` from PS4 SDK
