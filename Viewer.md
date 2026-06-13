@@ -7,6 +7,10 @@ Drag & drop EMT PSB model file on this tool.
 
 Click `Motion` button to view character's animations.
 
+You can take screenshot with these buttons:
+* Quick ScreenShot: Save image for the current window
+* Advanced ScreenShot: Save image with the resolution set in settings window (1920x1080 by default)
+
 ## EMT PSB
 FreeMote Viewer is only for EMT PSBs.
 
