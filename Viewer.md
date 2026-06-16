@@ -42,3 +42,23 @@ When drag & drop, select all files and then drag the non-Main part (head) on FMV
 `FreeMoteViewer head.psb body.psb`
 
 FreeMote will try to fix partial exported PSBs because they are likely to contain invalid metadata. If the display result seems to be wrong, you can disable the fix feature by `-nf` or `--no-fix`.
+
+## Features
+
+Keyboard control:
+
+* F10: Play/Pause
+* F11: Quick screenshot
+* F12: Advanced screenshot
+* WSAD: Up/Down/Left/Right
+* =/-: Zoom in/out
+* Backspace: Reset scale/position
+
+Quick screenshot: Capture the current live screen (the image that is actually displayed on window)
+
+Advanced screenshot: Capture the current source image at a specified resolution (the model's position on main window won't affect this screenshot)
+
+Advanced screenshot settings:
+* Screenshot size: Advanced screenshots will be taken with this size
+* Keep 100% scale: Scale changes in main window won't affect screenshot (always 100% scale)
+* Center point: Select the center point for Advanced screenshots (options other than `default` and `0` may not supported by every model)
