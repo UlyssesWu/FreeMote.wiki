@@ -51,7 +51,7 @@ Keyboard control:
 * F11: Quick screenshot
 * F12: Advanced screenshot
 * WSAD: Up/Down/Left/Right
-* =/-: Zoom in/out
+* =(+)/-: Zoom in/out
 * Backspace: Reset scale/position
 
 Quick screenshot: Capture the current live screen (the image that is actually displayed on window)
