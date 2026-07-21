@@ -37,6 +37,24 @@ Decode: ⚠Need External Tool to get WAV, otherwise extract XWMA file
 
 Encode: ⚠Need External Tool
 
+## XMA2 (Xbox)
+External Tool: `xma2encode.exe from Xbox SDK
+
+Decode: ⚠Need External Tool to get WAV, otherwise extract XMA2 file
+
+Encode: ⚠Need External Tool
+
+## ADPCM WAV (Windows)
+External Tool: `ffmpeg.exe`
+
+Decode: ✔Don't require External Tool
+
+Encode: ✔Don't require External Tool
+
+Notes: Windows Groove Music App is unable to play WAV (ADPCM). Use other players like FooBar2000 or Windows Media Player.
+
+You can use ffmpeg manually to convert ADPCM WAV to common PCM WAV and vice versa.
+
 ## AT9 (PS)
 External Tool: `at9tool.exe` from PS4 SDK
 
@@ -45,6 +63,13 @@ Decode: ✔Don't require External Tool
 Encode: ⚠Need External Tool
 
 Notes: You can set AT9 encode bitrate using `"At9BitRate": 60` in `resx.json` `Context`. By default FreeMote is using 96, which is the best quality for single channel audio. However some games are using `60` for a smaller size.
+
+## AT3 (ATRAC3+) (PS3)
+External Tool: `at3tool.exe` from PS3 SDK
+
+Decode: ✔Don't require External Tool
+
+Encode: ⚠Need External Tool
 
 ## HEVAG (PS)
 External Tool: `vagconv2.exe` from PS4 SDK
@@ -67,25 +92,7 @@ Decode: ✔Don't require External Tool
 
 Encode: ✔Don't require External Tool
 
-## ADPCM WAV (Windows)
-External Tool: `ffmpeg.exe`
-
-Decode: ✔Don't require External Tool
-
-Encode: ✔Don't require External Tool
-
-Notes: Windows Groove Music App is unable to play WAV (ADPCM). Use other players like FooBar2000 or Windows Media Player.
-
-You can use ffmpeg manually to convert ADPCM WAV to common PCM WAV and vice versa.
-
 ## P16 (NX/Android)
 Decode: ✔Don't require External Tool
 
 Encode: ✔Don't require External Tool
-
-## AT3 (ATRAC3+) (PS3)
-External Tool: `at3tool.exe` from PS3 SDK
-
-Decode: ✔Don't require External Tool
-
-Encode: ⚠Need External Tool
