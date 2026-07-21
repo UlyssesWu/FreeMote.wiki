@@ -82,3 +82,10 @@ You can use ffmpeg manually to convert ADPCM WAV to common PCM WAV and vice vers
 Decode: ✔Don't require External Tool
 
 Encode: ✔Don't require External Tool
+
+## AT3 (ATRAC3+) (PS3)
+External Tool: `at3tool.exe` from PS3 SDK
+
+Decode: ✔Don't require External Tool
+
+Encode: ⚠Need External Tool
