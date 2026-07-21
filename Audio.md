@@ -38,7 +38,7 @@ Decode: ⚠Need External Tool to get WAV, otherwise extract XWMA file
 Encode: ⚠Need External Tool
 
 ## XMA2 (Xbox)
-External Tool: `xma2encode.exe from Xbox SDK
+External Tool: `xma2encode.exe` from Xbox SDK
 
 Decode: ⚠Need External Tool to get WAV, otherwise extract XMA2 file
 
