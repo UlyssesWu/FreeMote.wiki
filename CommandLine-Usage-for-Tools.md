@@ -118,7 +118,8 @@ Options:
   -k|--key <KEY>         Set key (get file name from input path)
   -l|--length <LEN>      Set key length. Default=131
   -1by1|--enumerate      Disable parallel processing (can be slow but save a lot memory)
-
+  -c|--compression <VALUE>  Set shell-specific compression option (MZS: integer level; LZ4: LZ4Level name; MDF/PSZ: fast
+                            or best). Invalid values fallback to default.
 Example:
   PsBuild info-psb sample_info.psb.m.json (Key specified in resx.json)
   PsBuild info-psb -k 1234567890ab -l 131 sample_info.psb.m.json (Must keep every filename correct)
@@ -126,6 +127,7 @@ Example:
   If there are both `a.psb.m` and `a.psb.m.json` in the source folder, `.json` will be used (unless using `--packed`).
   If you don't have enough RAM to keep the whole output, use `-1by1` and wait patiently.
 ```
+For info-psb with shells (MZS,LZ4,MDF), you can use `--compression` to set a higher compression level.
  
 ### replace
 In-place Replace: replace the PSB's textures. Only works for pure PSBs with not compressed textures (RGBA8, RGBA4444).
