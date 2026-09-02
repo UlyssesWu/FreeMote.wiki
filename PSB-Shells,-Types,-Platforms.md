@@ -39,7 +39,7 @@ Must be decrypted with a key (not the `PSB key`).
 
 Extensions: .m
 
-Key: usually hex string (a 13 characters string for most cases, can be different for M2 games, such as 9, and there could be any string rather than just hex. the string's length here is not the Key Length), e.g. `523aad2de7132`, `38757621acf82`, `ae3bb93923bf8`, `Rj9Pegoh4`, `25G/xpvTbsb+6`
+Key: usually hex string (a 13 characters string for most cases, can be different for M2 games, such as 9, and there could be any string rather than just hex. the string's length here is not the Key Length), e.g. `523aad2de7132`, `38757621acf82`, `ae3bb93923bf8`, `Rj9Pegoh4`, `25G/xpvTbsb+6`, `Illegal function call`
 
 Seed: key + file name, e.g. `523aad2de7132font_info.psb.m`, `38757621acf82voice_info.psb.m`
 
