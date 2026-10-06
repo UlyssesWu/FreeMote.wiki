@@ -39,3 +39,13 @@ This will lead to a wrong display for recompiled PSB.
 ### How to edit PIMG (UI PSB)
 
 https://github.com/UlyssesWu/FreeMote/issues/109
+
+### FreeMoteViewer not working
+
+If you double-click FreeMoteViewer.exe but the help dialog does not appear, you may need to install the following dependencies, or check whether your PC uses an architecture other than `x86_64 (AMD64)`.
+
+DX9: 
+https://www.microsoft.com/en-us/download/details.aspx?id=8109
+
+VC++: 
+https://aka.ms/vc14/vc_redist.x64.exe
