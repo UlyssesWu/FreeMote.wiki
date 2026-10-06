@@ -1,10 +1,10 @@
 # FreeMote Viewer
 
-**FreeMote Viewer** is a tool to view pure (and also some impure) EMT models.
+**FreeMote Viewer** (FMV) is a tool to view pure (and also some impure) EMT models.
 
 ## Dependencies
 
-Make sure the following componments are installed:
+Make sure that the following dependencies have been installed correctly, otherwise FMV may not function properly.
 
 DX9: 
 https://www.microsoft.com/en-us/download/details.aspx?id=8109
