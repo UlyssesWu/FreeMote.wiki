@@ -46,6 +46,8 @@ If you double-click FreeMoteViewer.exe but the help dialog does not appear, you 
 
 DX9: 
 https://www.microsoft.com/en-us/download/details.aspx?id=8109
+or 
+https://www.microsoft.com/en-us/download/details.aspx?id=35
 
 VC++: 
 https://aka.ms/vc14/vc_redist.x64.exe
